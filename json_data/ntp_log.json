@@ -1,0 +1,77 @@
+[
+  {
+    "MAC": "00:1A:2B:3C:4D:5E",
+    "Serial_Number": "SN123456789",
+    "Firmware_Version": "004.011.078",
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.078 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "00:1A:2B:3C:4D:5E",
+    "Serial_Number": "SN123456789",
+    "Firmware_Version": "004.011.078",
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded,set ntp status as 3",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "00:1A:2B:3C:4D:5E",
+    "Serial_Number": "SN123456789",
+    "Firmware_Version": "004.011.079",
+    "Timestamp": "2025-09-11T19:50:04",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.079 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "00:1A:2B:3C:4D:5E",
+    "Serial_Number": "SN123456789",
+    "Firmware_Version": "004.011.078",
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed,set ntp status as 0",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.146.197",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "dnsCallback Status = 1",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "No AAAA records found",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.147.5",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.147.197",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  }
+]

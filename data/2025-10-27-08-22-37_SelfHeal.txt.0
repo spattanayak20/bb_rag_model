@@ -1,0 +1,22 @@
+2025-09-10T19:49:51 RDKB_SELFHEAL : CPU usage is 8 at timestamp 2025:09:10:19:49:20
+2025-09-10T19:49:51 [RDKB_SELFHEAL] : Firmware upgrade start time : 3600
+2025-09-10T19:49:51 [RDKB_SELFHEAL] : Firmware upgrade end time : 10800
+2025-09-10T19:49:51 [RDKB_SELFHEAL] : Current time in seconds : 71391
+2025-09-10T19:49:51 DHCPv6_Client_type is 
+2025-09-10T19:49:52 [RDKB_SELFHEAL] : Value of lanSelfheal : 
+2025-09-10T19:49:52 selfheal code : brlan0 exists and it has ip
+/usr/ccsp/tad//task_health_monitor.sh: line 2887: [: -eq: unary operator expected
+2025-09-10T19:49:52 [RDKB_SELFHEAL] : BRIDGE_MODE is 0
+2025-09-10T19:49:52 [RDKB_SELFHEAL] : FIREWALL_ENABLED is 1
+-A PREROUTING -i brlan0 -j prerouting_fromlan
+-A PREROUTING -i brlan0 -j prerouting_devices
+-A PREROUTING -i erouter0 -j prerouting_fromwan
+-A PREROUTING -i erouter0 -j prerouting_fromwan_todmz
+2025-09-10T19:49:52 [RDKB_SELFHEAL] [DHCPCORRUPT_TRACE] : lan_ipaddr = 192.168.2.1 lan_netmask = 255.255.255.0
+2025-09-10T19:49:52 [RDKB_SELFHEAL] [DHCPCORRUPT_TRACE] :  lost_and_found_enable = 
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+2025-09-10T19:49:52 [RDKB_SELFHEAL] : Global IPv6 is present
+2025-09-10T19:49:52 Telemetry 2.0 feature is true
+

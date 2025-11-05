@@ -1,0 +1,17 @@
+2025-10-27T08:22:08 telekom: DCM_log - Setting the retry_attempts : 5
+2025-10-27T08:22:09 telekom: DCM_log - Setting the retry_Interval : 180
+2025-10-27T08:22:09 telekom: DCM_log - Retry Delay after adding random delay is: 212
+2025-10-27T08:22:09 telekom: DCM_log - Startup Delay after adding random delay is: 21
+2025-10-27T08:22:09 telekom: DCM_log - Starting execution of DCMscript.sh
+2025-10-27T08:22:09 telekom: DCM_log - URL: 0
+2025-10-27T08:22:09 telekom: DCM_log - DCM_TFTP_SERVER: 0
+2025-10-27T08:22:09 telekom: DCM_log - BOOT_FLAG: 0
+2025-10-27T08:22:09 telekom: DCM_log - CHECK_ON_REBOOT: 1
+2025-10-27T08:22:09 telekom: DCM_log - URL: https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/loguploader/getSettings
+2025-10-27T08:22:09 telekom: DCM_log - BOOT_FLAG: 0
+2025-10-27T08:22:09 telekom: DCM_log - CHECK_ON_REBOOT: 1
+2025-10-27T08:22:09 telekom: DCM_log - upload_httplink urn:settings:LogUploadSettings:UploadRepository' is not found in DCMSettings.conf
+2025-10-27T08:22:09 telekom: DCM_log - As part of random startup delay, Sleeping for 21 seconds ...
+2025-10-27T08:22:14 telekom: DCM_log - X-TRACKING-ID :d3a100268883463ea16e9a4659f58e57
+forcing uploadOnReboot as default true
+

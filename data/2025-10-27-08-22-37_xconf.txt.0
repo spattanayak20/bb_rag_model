@@ -1,0 +1,21 @@
+2025-10-27T08:22:04 telekom: XCONF.SCRIPT: Device time has been synchronized
+2025-10-27T08:22:04 telekom: XCONF.SCRIPT: Check Update time being calculated within maintenance window start and end time.
+2025-10-27T08:22:04 telekom: XCONF.SCRIPT: window start time: 3600, endtime : 10800
+2025-10-27T08:22:04 telekom: XCONF.SCRIPT: Time Generated : 1 hr 44 min
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT: Device time has been synchronized
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT: Check Update time being calculated within maintenance window start and end time.
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT: window start time: 3600, endtime : 10800
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT: Time Generated : 1 hr 28 min
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : Done Cleanup
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : image_type is
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : Values written to /tmp/Xconf are URL=https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : Check if the WAN interface has an ip address
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : Checking image availability at boot up
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : **RETRY is 1 and RETRY_FLAG is 1**
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT :Attempting TLS1.2 connection to https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : Trying Direct Communication
+2025-10-27T08:22:13 telekom: XCONF.SCRIPT : CURL_CMD:/usr/bin/curl --dump-header /tmp/track.txt --tlsv1.2 --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt  --interface erouter0 -4 -w '%{http_code}\n'  'https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/?eStbMac=54:B7:BD:50:39:3F&firmwareVersion=004.011.078&env=&model=DT-HGW01A-ARC&partnerId=telekom-de-test&$&capabilities=rebootDecoupled&capabilities=RCDL&capabilities=supportsFullHttpUrl' -o "/tmp/response.txt"  --connect-timeout 30 -m 30
+2025-10-27T08:22:14 telekom: XCONF.SCRIPT : Direct Communication - ret:0, http_code:404
+2025-10-27T08:22:14 telekom: XCONF.SCRIPT : HTTP RESPONSE CODE is 404
+2025-10-27T08:22:14 telekom: XCONF.SCRIPT : Response code received is 404
+

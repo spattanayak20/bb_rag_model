@@ -1,0 +1,291 @@
+WAN interface: eth0.8 uplink speed: 100000
+/userfs/bin/qosrule discpline LanEnable 1
+/userfs/bin/qosrule discpline LanRate uplink-bandwidth 100000
+/userfs/bin/qosrule discpline LanWRR 1 1 1 1 4 3 2 1 uplink-bandwidth 100000 queuemask 255
+/userfs/bin/qdmamgr_lan set txratelimit 13 Enable 100000
+Exec. Successful
+tc qdisc del dev erouter0 root
+RTNETLINK answers: No such file or directory
+tc filter del dev erouter0
+tc qdisc add dev erouter0 root handle 1: cbq avpkt 1000 bandwidth 100000kbit
+tc qdisc add dev erouter0 clsact
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x00 0xff action skbedit mark 0x00/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x20 0xff action skbedit mark 0x70/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x40 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x48 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x50 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x58 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x60 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x68 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x70 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x78 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x88 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x90 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x98 0xff action skbedit mark 0x60/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0x80 0xff action skbedit mark 0x50/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0xa0 0xff action skbedit mark 0x50/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0xb8 0xff action skbedit mark 0x50/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0xc0 0xff action skbedit mark 0x50/0x70
+tc filter add dev erouter0 parent 1: u32 match ip tos 0xe0 0xff action skbedit mark 0x50/0x70
+tc filter show dev erouter0
+filter parent 1: protocol all pref 49135 u32 chain 0 
+filter parent 1: protocol all pref 49135 u32 chain 0 fh 811: ht divisor 1 
+filter parent 1: protocol all pref 49135 u32 chain 0 fh 811::800 order 2048 key ht 811 bkt 0 terminal flowid ??? not_in_hw 
+  match 00e00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 18 ref 1 bind 1
+
+filter parent 1: protocol all pref 49136 u32 chain 0 
+filter parent 1: protocol all pref 49136 u32 chain 0 fh 810: ht divisor 1 
+filter parent 1: protocol all pref 49136 u32 chain 0 fh 810::800 order 2048 key ht 810 bkt 0 terminal flowid ??? not_in_hw 
+  match 00c00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 17 ref 1 bind 1
+
+filter parent 1: protocol all pref 49137 u32 chain 0 
+filter parent 1: protocol all pref 49137 u32 chain 0 fh 80f: ht divisor 1 
+filter parent 1: protocol all pref 49137 u32 chain 0 fh 80f::800 order 2048 key ht 80f bkt 0 terminal flowid ??? not_in_hw 
+  match 00b80000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 16 ref 1 bind 1
+
+filter parent 1: protocol all pref 49138 u32 chain 0 
+filter parent 1: protocol all pref 49138 u32 chain 0 fh 80e: ht divisor 1 
+filter parent 1: protocol all pref 49138 u32 chain 0 fh 80e::800 order 2048 key ht 80e bkt 0 terminal flowid ??? not_in_hw 
+  match 00a00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 15 ref 1 bind 1
+
+filter parent 1: protocol all pref 49139 u32 chain 0 
+filter parent 1: protocol all pref 49139 u32 chain 0 fh 80d: ht divisor 1 
+filter parent 1: protocol all pref 49139 u32 chain 0 fh 80d::800 order 2048 key ht 80d bkt 0 terminal flowid ??? not_in_hw 
+  match 00800000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 14 ref 1 bind 1
+
+filter parent 1: protocol all pref 49140 u32 chain 0 
+filter parent 1: protocol all pref 49140 u32 chain 0 fh 80c: ht divisor 1 
+filter parent 1: protocol all pref 49140 u32 chain 0 fh 80c::800 order 2048 key ht 80c bkt 0 terminal flowid ??? not_in_hw 
+  match 00980000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 13 ref 1 bind 1
+
+filter parent 1: protocol all pref 49141 u32 chain 0 
+filter parent 1: protocol all pref 49141 u32 chain 0 fh 80b: ht divisor 1 
+filter parent 1: protocol all pref 49141 u32 chain 0 fh 80b::800 order 2048 key ht 80b bkt 0 terminal flowid ??? not_in_hw 
+  match 00900000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 12 ref 1 bind 1
+
+filter parent 1: protocol all pref 49142 u32 chain 0 
+filter parent 1: protocol all pref 49142 u32 chain 0 fh 80a: ht divisor 1 
+filter parent 1: protocol all pref 49142 u32 chain 0 fh 80a::800 order 2048 key ht 80a bkt 0 terminal flowid ??? not_in_hw 
+  match 00880000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 11 ref 1 bind 1
+
+filter parent 1: protocol all pref 49143 u32 chain 0 
+filter parent 1: protocol all pref 49143 u32 chain 0 fh 809: ht divisor 1 
+filter parent 1: protocol all pref 49143 u32 chain 0 fh 809::800 order 2048 key ht 809 bkt 0 terminal flowid ??? not_in_hw 
+  match 00780000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 10 ref 1 bind 1
+
+filter parent 1: protocol all pref 49144 u32 chain 0 
+filter parent 1: protocol all pref 49144 u32 chain 0 fh 808: ht divisor 1 
+filter parent 1: protocol all pref 49144 u32 chain 0 fh 808::800 order 2048 key ht 808 bkt 0 terminal flowid ??? not_in_hw 
+  match 00700000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 9 ref 1 bind 1
+
+filter parent 1: protocol all pref 49145 u32 chain 0 
+filter parent 1: protocol all pref 49145 u32 chain 0 fh 807: ht divisor 1 
+filter parent 1: protocol all pref 49145 u32 chain 0 fh 807::800 order 2048 key ht 807 bkt 0 terminal flowid ??? not_in_hw 
+  match 00680000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 8 ref 1 bind 1
+
+filter parent 1: protocol all pref 49146 u32 chain 0 
+filter parent 1: protocol all pref 49146 u32 chain 0 fh 806: ht divisor 1 
+filter parent 1: protocol all pref 49146 u32 chain 0 fh 806::800 order 2048 key ht 806 bkt 0 terminal flowid ??? not_in_hw 
+  match 00600000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 7 ref 1 bind 1
+
+filter parent 1: protocol all pref 49147 u32 chain 0 
+filter parent 1: protocol all pref 49147 u32 chain 0 fh 805: ht divisor 1 
+filter parent 1: protocol all pref 49147 u32 chain 0 fh 805::800 order 2048 key ht 805 bkt 0 terminal flowid ??? not_in_hw 
+  match 00580000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 6 ref 1 bind 1
+
+filter parent 1: protocol all pref 49148 u32 chain 0 
+filter parent 1: protocol all pref 49148 u32 chain 0 fh 804: ht divisor 1 
+filter parent 1: protocol all pref 49148 u32 chain 0 fh 804::800 order 2048 key ht 804 bkt 0 terminal flowid ??? not_in_hw 
+  match 00500000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 5 ref 1 bind 1
+
+filter parent 1: protocol all pref 49149 u32 chain 0 
+filter parent 1: protocol all pref 49149 u32 chain 0 fh 803: ht divisor 1 
+filter parent 1: protocol all pref 49149 u32 chain 0 fh 803::800 order 2048 key ht 803 bkt 0 terminal flowid ??? not_in_hw 
+  match 00480000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 4 ref 1 bind 1
+
+filter parent 1: protocol all pref 49150 u32 chain 0 
+filter parent 1: protocol all pref 49150 u32 chain 0 fh 802: ht divisor 1 
+filter parent 1: protocol all pref 49150 u32 chain 0 fh 802::800 order 2048 key ht 802 bkt 0 terminal flowid ??? not_in_hw 
+  match 00400000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 3 ref 1 bind 1
+
+filter parent 1: protocol all pref 49151 u32 chain 0 
+filter parent 1: protocol all pref 49151 u32 chain 0 fh 801: ht divisor 1 
+filter parent 1: protocol all pref 49151 u32 chain 0 fh 801::800 order 2048 key ht 801 bkt 0 terminal flowid ??? not_in_hw 
+  match 00200000/00ff0000 at 0
+	action order 1: skbedit  mark 112/0x70 pipe
+	 index 2 ref 1 bind 1
+
+filter parent 1: protocol all pref 49152 u32 chain 0 
+filter parent 1: protocol all pref 49152 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol all pref 49152 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 00000000/00ff0000 at 0
+	action order 1: skbedit  mark 0/0x70 pipe
+	 index 1 ref 1 bind 1
+
+tc filter show dev erouter0 >> /rdklogs/logs/qos_config.log
+filter parent 1: protocol all pref 49135 u32 chain 0 
+filter parent 1: protocol all pref 49135 u32 chain 0 fh 811: ht divisor 1 
+filter parent 1: protocol all pref 49135 u32 chain 0 fh 811::800 order 2048 key ht 811 bkt 0 terminal flowid ??? not_in_hw 
+  match 00e00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 18 ref 1 bind 1
+
+filter parent 1: protocol all pref 49136 u32 chain 0 
+filter parent 1: protocol all pref 49136 u32 chain 0 fh 810: ht divisor 1 
+filter parent 1: protocol all pref 49136 u32 chain 0 fh 810::800 order 2048 key ht 810 bkt 0 terminal flowid ??? not_in_hw 
+  match 00c00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 17 ref 1 bind 1
+
+filter parent 1: protocol all pref 49137 u32 chain 0 
+filter parent 1: protocol all pref 49137 u32 chain 0 fh 80f: ht divisor 1 
+filter parent 1: protocol all pref 49137 u32 chain 0 fh 80f::800 order 2048 key ht 80f bkt 0 terminal flowid ??? not_in_hw 
+  match 00b80000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 16 ref 1 bind 1
+
+filter parent 1: protocol all pref 49138 u32 chain 0 
+filter parent 1: protocol all pref 49138 u32 chain 0 fh 80e: ht divisor 1 
+filter parent 1: protocol all pref 49138 u32 chain 0 fh 80e::800 order 2048 key ht 80e bkt 0 terminal flowid ??? not_in_hw 
+  match 00a00000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 15 ref 1 bind 1
+
+filter parent 1: protocol all pref 49139 u32 chain 0 
+filter parent 1: protocol all pref 49139 u32 chain 0 fh 80d: ht divisor 1 
+filter parent 1: protocol all pref 49139 u32 chain 0 fh 80d::800 order 2048 key ht 80d bkt 0 terminal flowid ??? not_in_hw 
+  match 00800000/00ff0000 at 0
+	action order 1: skbedit  mark 80/0x70 pipe
+	 index 14 ref 1 bind 1
+
+filter parent 1: protocol all pref 49140 u32 chain 0 
+filter parent 1: protocol all pref 49140 u32 chain 0 fh 80c: ht divisor 1 
+filter parent 1: protocol all pref 49140 u32 chain 0 fh 80c::800 order 2048 key ht 80c bkt 0 terminal flowid ??? not_in_hw 
+  match 00980000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 13 ref 1 bind 1
+
+filter parent 1: protocol all pref 49141 u32 chain 0 
+filter parent 1: protocol all pref 49141 u32 chain 0 fh 80b: ht divisor 1 
+filter parent 1: protocol all pref 49141 u32 chain 0 fh 80b::800 order 2048 key ht 80b bkt 0 terminal flowid ??? not_in_hw 
+  match 00900000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 12 ref 1 bind 1
+
+filter parent 1: protocol all pref 49142 u32 chain 0 
+filter parent 1: protocol all pref 49142 u32 chain 0 fh 80a: ht divisor 1 
+filter parent 1: protocol all pref 49142 u32 chain 0 fh 80a::800 order 2048 key ht 80a bkt 0 terminal flowid ??? not_in_hw 
+  match 00880000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 11 ref 1 bind 1
+
+filter parent 1: protocol all pref 49143 u32 chain 0 
+filter parent 1: protocol all pref 49143 u32 chain 0 fh 809: ht divisor 1 
+filter parent 1: protocol all pref 49143 u32 chain 0 fh 809::800 order 2048 key ht 809 bkt 0 terminal flowid ??? not_in_hw 
+  match 00780000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 10 ref 1 bind 1
+
+filter parent 1: protocol all pref 49144 u32 chain 0 
+filter parent 1: protocol all pref 49144 u32 chain 0 fh 808: ht divisor 1 
+filter parent 1: protocol all pref 49144 u32 chain 0 fh 808::800 order 2048 key ht 808 bkt 0 terminal flowid ??? not_in_hw 
+  match 00700000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 9 ref 1 bind 1
+
+filter parent 1: protocol all pref 49145 u32 chain 0 
+filter parent 1: protocol all pref 49145 u32 chain 0 fh 807: ht divisor 1 
+filter parent 1: protocol all pref 49145 u32 chain 0 fh 807::800 order 2048 key ht 807 bkt 0 terminal flowid ??? not_in_hw 
+  match 00680000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 8 ref 1 bind 1
+
+filter parent 1: protocol all pref 49146 u32 chain 0 
+filter parent 1: protocol all pref 49146 u32 chain 0 fh 806: ht divisor 1 
+filter parent 1: protocol all pref 49146 u32 chain 0 fh 806::800 order 2048 key ht 806 bkt 0 terminal flowid ??? not_in_hw 
+  match 00600000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 7 ref 1 bind 1
+
+filter parent 1: protocol all pref 49147 u32 chain 0 
+filter parent 1: protocol all pref 49147 u32 chain 0 fh 805: ht divisor 1 
+filter parent 1: protocol all pref 49147 u32 chain 0 fh 805::800 order 2048 key ht 805 bkt 0 terminal flowid ??? not_in_hw 
+  match 00580000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 6 ref 1 bind 1
+
+filter parent 1: protocol all pref 49148 u32 chain 0 
+filter parent 1: protocol all pref 49148 u32 chain 0 fh 804: ht divisor 1 
+filter parent 1: protocol all pref 49148 u32 chain 0 fh 804::800 order 2048 key ht 804 bkt 0 terminal flowid ??? not_in_hw 
+  match 00500000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 5 ref 1 bind 1
+
+filter parent 1: protocol all pref 49149 u32 chain 0 
+filter parent 1: protocol all pref 49149 u32 chain 0 fh 803: ht divisor 1 
+filter parent 1: protocol all pref 49149 u32 chain 0 fh 803::800 order 2048 key ht 803 bkt 0 terminal flowid ??? not_in_hw 
+  match 00480000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 4 ref 1 bind 1
+
+filter parent 1: protocol all pref 49150 u32 chain 0 
+filter parent 1: protocol all pref 49150 u32 chain 0 fh 802: ht divisor 1 
+filter parent 1: protocol all pref 49150 u32 chain 0 fh 802::800 order 2048 key ht 802 bkt 0 terminal flowid ??? not_in_hw 
+  match 00400000/00ff0000 at 0
+	action order 1: skbedit  mark 96/0x70 pipe
+	 index 3 ref 1 bind 1
+
+filter parent 1: protocol all pref 49151 u32 chain 0 
+filter parent 1: protocol all pref 49151 u32 chain 0 fh 801: ht divisor 1 
+filter parent 1: protocol all pref 49151 u32 chain 0 fh 801::800 order 2048 key ht 801 bkt 0 terminal flowid ??? not_in_hw 
+  match 00200000/00ff0000 at 0
+	action order 1: skbedit  mark 112/0x70 pipe
+	 index 2 ref 1 bind 1
+
+filter parent 1: protocol all pref 49152 u32 chain 0 
+filter parent 1: protocol all pref 49152 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol all pref 49152 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 00000000/00ff0000 at 0
+	action order 1: skbedit  mark 0/0x70 pipe
+	 index 1 ref 1 bind 1
+
+/userfs/bin/hw_nat -!
+method = HW_NAT_TAB_CLEAN
+done
+delete existing tc qdisc rule = tc qdisc del dev eth0.8 root
+RTNETLINK answers: No such file or directory
+add a tc qdisc rule = tc qdisc add dev eth0.8 root handle 1: htb
+LCP tc filer = tc filter add dev eth0.8 parent 1: basic match 'cmp(u16 at 12 layer link eq 0x8864)' and 'cmp(u16 at 20 layer link eq 0xc021)' action vlan modify id 7 priority 6
+

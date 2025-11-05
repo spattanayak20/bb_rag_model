@@ -1,0 +1,55 @@
+2025-09-10T19:50:04 : /etc/resolv.dnsmasq is not empty 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 :NAPTR records found
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 :SRV records found
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 :SRV records found
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 :SRV records found
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.146.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.5
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.146.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.5
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.146.197
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+2025-09-10T19:50:04 : dnsCallback Status = 0 
+2025-09-10T19:50:04 : IP address type is 2 
+2025-09-10T19:50:04 :IP adress is 217.0.147.5
+2025-09-10T19:50:04 : dnsCallback Status = 1 
+2025-09-10T19:50:04 : No AAAA records found 
+

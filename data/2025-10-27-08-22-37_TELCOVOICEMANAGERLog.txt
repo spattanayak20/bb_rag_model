@@ -1,0 +1,36 @@
+2025-09-10T19:50:03 telekom: TELCOVOICEMANAGER.INFO [tid=2077] updateVoiceServicesCfg:562 Save 'Device.Services.VoiceService.1.X_RDK_BoundIfName' in JSON file???
+2025-09-10T19:50:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] Before committing:Device.Services.VoiceService.1.
+2025-09-10T19:50:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] After committing:Device.Services.VoiceService.1.:0
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:335 Notified Event : telcovoicemgr_bound_ifname, Value : erouter0
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_event_handler:357 voice_event_handler => Evt Name : telcovoicemgr_bound_ifname , Value : erouter0 , IfName : erouter0, Family : IPv6Prio
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.INFO [tid=4766] event_set_wan_status:566 Voice Manager: VoIP IPv4 addr = {100.67.100.131}
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] event_set_wan_status:579 Voice Manager: No IPv6 address available
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.INFO [tid=4766] TelcoVoiceMgrDmlSetBoundIpAddress:1418:: Value changed for X_RDK_BoundIpAddr: 100.67.100.131
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.INFO [tid=4766] TelcoVoiceMgrDmlSetBoundIpAddress:1432:: Successfully passed X_RDK_BoundIpAddr: 100.67.100.131 to VoIP OEM Stack.
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.INFO [tid=4766] TelcoVoiceMgrDmlSetLinkState:1915:: Value changed for linkState: 1
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.ERROR [tid=4766] TelcoVoiceMgrHal_SetParam - 1049 Set request for [WanLinkStatus] is failed
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.ERROR [tid=4766] TelcoVoiceMgrDmlSetLinkState:1927:: Failed to set param WanLinkStatus value 1
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:323 Waiting for new wan event . . . !
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:335 Notified Event : firewall-status, Value : starting
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_event_handler:357 voice_event_handler => Evt Name : firewall-status , Value : starting , IfName : erouter0, Family : IPv6Prio
+2025-09-10T19:50:04 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:323 Waiting for new wan event . . . !
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:335 Notified Event : firewall-status, Value : started
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_event_handler:357 voice_event_handler => Evt Name : firewall-status , Value : started , IfName : erouter0, Family : IPv6Prio
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:323 Waiting for new wan event . . . !
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.ERROR [tid=2077] TelcoVoiceMgrHal_SetParam - 1049 Set request for [Device.Services.VoiceService.1.X_RDK_NTP_Synchronized] is failed
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.ERROR [tid=2077] TelcoVoiceMgrDmlSetNTPSynchronized:681  [TelcoVoiceMgrHal_SetParam failed][strValue=false]
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.WARN [tid=2077] Before committing:Device.X_RDK_TelcoVoice.
+2025-09-10T19:50:09 telekom: TELCOVOICEMANAGER.WARN [tid=2077] After committing:Device.X_RDK_TelcoVoice.:0
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:335 Notified Event : firewall-status, Value : starting
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_event_handler:357 voice_event_handler => Evt Name : firewall-status , Value : starting , IfName : erouter0, Family : IPv6Prio
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:323 Waiting for new wan event . . . !
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:335 Notified Event : firewall-status, Value : started
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_event_handler:357 voice_event_handler => Evt Name : firewall-status , Value : started , IfName : erouter0, Family : IPv6Prio
+2025-09-10T19:50:10 telekom: TELCOVOICEMANAGER.WARN [tid=4766] voice_manager_nw_monitor:323 Waiting for new wan event . . . !
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.ERROR [tid=2077] TelcoVoiceMgrHal_SetParam - 1049 Set request for [Device.Services.VoiceService.1.X_RDK_NTP_Synchronized] is failed
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.ERROR [tid=2077] TelcoVoiceMgrDmlSetNTPSynchronized:681  [TelcoVoiceMgrHal_SetParam failed][strValue=true]
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] Before committing:Device.X_RDK_TelcoVoice.
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] After committing:Device.X_RDK_TelcoVoice.:0
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] Before committing:Device.X_RDK_TelcoVoice.
+2025-10-27T08:22:03 telekom: TELCOVOICEMANAGER.WARN [tid=2077] After committing:Device.X_RDK_TelcoVoice.:0
+

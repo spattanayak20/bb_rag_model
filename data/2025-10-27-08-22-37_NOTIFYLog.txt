@@ -1,0 +1,183 @@
+2025-09-10T19:50:09 telekom: NOTIFY.INFO [tid=612]  
+ Notification : call PAM notification
+2025-09-10T19:50:09 telekom: NOTIFY.INFO [tid=612]  
+ Notification : call TelcoVoiceManager notification
+2025-10-27T08:22:03 telekom: NOTIFY.INFO [tid=612]  
+ Notification : call TelcoVoiceManager notification
+2025-10-27T08:22:03 telekom: NOTIFY.INFO [tid=612]  
+ Notification : call TelcoVoiceManager notification
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter RadioApplyDone is added in the list by com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter WPS-STATUS is added in the list by com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NotifyComponent.X_RDKCENTRAL-COM_Connected-Client is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.Bridging.Bridge.1.Port.8.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.Bridging.Bridge.2.Port.2.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DeviceInfo.X_COMCAST_COM_xfinitywifiEnable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.1.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.1.Security.X_COMCAST-COM_KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.1.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.1.X_CISCO_COM_MACFilter.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.1.X_CISCO_COM_MACFilter.FilterAsBlackList is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.2.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.2.Security.X_COMCAST-COM_KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.2.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.2.X_CISCO_COM_MACFilter.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.2.X_CISCO_COM_MACFilter.FilterAsBlackList is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.3.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.3.Security.X_COMCAST-COM_KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.3.Security.KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.3.Security.PreSharedKey is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.4.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.4.Security.X_COMCAST-COM_KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.4.Security.KeyPassphrase is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.4.Security.PreSharedKey is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.1.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.2.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.1.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.1.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.2.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.2.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.3.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.3.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.4.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.4.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanMode is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FilterAnonymousInternetRequests is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FilterHTTP is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FilterIdent is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FilterMulticast is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FilterP2P is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_Security.Firewall.FirewallLevel is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanIPAddress is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanSubnetMask is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DHCPv4.Server.Pool.1.MinAddress is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DHCPv4.Server.Pool.1.MaxAddress is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DHCPv4.Server.Pool.1.LeaseTime is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NAT.X_CISCO_COM_DMZ.Enable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NAT.X_CISCO_COM_DMZ.InternalIP is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NAT.X_CISCO_COM_DMZ.IPv6Host is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NAT.X_Comcast_com_EnablePortMapping is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DeviceInfo.X_RDKCENTRAL-COM_CloudUIEnable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.DeviceInfo.X_RDKCENTRAL-COM_AkerEnable is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.NotifyComponent.X_RDKCENTRAL-COM_PresenceNotification is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.X_CISCO_COM_FactoryResetRadioAndAp is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.5.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.6.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.9.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.10.SSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.5.Status is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.6.Status is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.9.Status is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.10.Status is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.5.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.6.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.9.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.10.SSIDAdvertisementEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.5.Security.RadiusServerIPAddr is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.6.Security.RadiusServerIPAddr is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.9.Security.RadiusServerIPAddr is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.10.Security.RadiusServerIPAddr is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.5.BSSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.6.BSSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.9.BSSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.SSID.10.BSSID is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.5.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.6.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.9.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.AccessPoint.10.Security.ModeEnabled is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.1.Channel is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.2.Channel is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.1.OperatingFrequencyBand is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.2.OperatingFrequencyBand is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.1.OperatingChannelBandwidth is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.WiFi.Radio.2.OperatingChannelBandwidth is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.IP.Diagnostics.IPPing.DiagnosticsState is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.IP.Diagnostics.DownloadDiagnostics.DiagnosticsState is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: NOTIFY.INFO [tid=567]  
+ Notification : Parameter Device.IP.Diagnostics.UploadDiagnostics.DiagnosticsState is added in the list by eRT.com.cisco.spvtg.ccsp.webpaagent
+

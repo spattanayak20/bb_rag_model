@@ -1,0 +1,6 @@
+2025-09-10T19:49:26 [WEBPA] Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:21:39 [WEBPA] Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:22:10 [WEBPA] WebPA is now ready to process requests
+2025-10-27T08:22:10 [WEBPA] event:device-status/mac:54b7bd50393f/operational/1761425383
+2025-10-27T08:22:10 [WEBPA] FIRMWARE_UPGRADE/33/0
+

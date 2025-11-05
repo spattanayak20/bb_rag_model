@@ -1,0 +1,34 @@
+2025-10-27T08:22:08 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Connecting to bus daemon...
+2025-10-27T08:22:08 telekom: CCSPCUJOAGENT.WARN [tid=4102782] RBus is enabled
+2025-10-27T08:22:08 telekom: CCSPCUJOAGENT.INFO [tid=4102782] rbus_core.c:553 Broker address: unix:///tmp/rtrouted
+2025-10-27T08:22:08 telekom: CCSPCUJOAGENT.INFO [tid=4102782] connection opened for eRT.com.cisco.spvtg.ccsp.cujoagent
+2025-10-27T08:22:08 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Connected to message bus... bus_handle: 0x1f53b80
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.INFO [tid=4102782] CcspBaseIf_Register_Event_rbus : rbus_registerEvent called for event: currentSessionIDSignal
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Interface 'CcspCcMessageBusIf' is added into CpeController.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Interface 'CcspComponentCommonDatamodelIf' is added into CpeController.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Interface 'dslhMiniWebSvcIf' is added into CpeController.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Unable to retrieve interface 'dslhLibCallbackSvcIf' in DslhCpeController.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Register empty object : com.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Register empty object : com.cisco.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Register empty object : com.cisco.spvtg.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Register empty object : com.cisco.spvtg.ccsp.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] DM Library module name = CCSP Base Data Model
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Looking for base object: com.cisco.spvtg.ccsp.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782]  base object  com.cisco.spvtg.ccsp.cujoagent. config context
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782]  com.cisco.spvtg.ccsp.cujoagent.Logging. config context
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782]  com.cisco.spvtg.ccsp.cujoagent.Memory. config context
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] DM Library module name = ccsp-cujo-agent
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Loading DM library libdml_ccsp_cujoagent.so...
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Initializing Cujo Agent...
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Starting event listener thread...
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Status of InitDataModel = 0
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] Search for empty object in 'dslhCpeCheckEmptyObject'
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] !!! Ready to register capabilities of 'eRT.com.cisco.spvtg.ccsp.cujoagent' to 'eRT.com.cisco.spvtg.ccsp.CR'...!!!
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.WARN [tid=4102782] !!! com.cisco.spvtg.ccsp.cujoagent registerCapabilities 15 items returns 100 !!!
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Updating global logging variables... Depending on the settings you might no longer see any log messages.
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.ERROR [tid=4102782] CcspBaseIf_discComponentSupportingNamespace_rbus Couldn't find the matching component, returning Failure for Device.LogAgent.X_RDKCENTRAL-COM_LoggerEnable
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.ERROR [tid=4102782] CcspBaseIf_discComponentSupportingNamespace_rbus Couldn't find the matching component, returning Failure for Device.LogAgent.X_RDKCENTRAL-COM_LogLevel
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.ERROR [tid=4102782] CcspBaseIf_discComponentSupportingNamespace_rbus Couldn't find the matching component, returning Failure for Device.LogAgent.X_RDKCENTRAL-COM_CujoAgent_LoggerEnable
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.ERROR [tid=4102782] CcspBaseIf_discComponentSupportingNamespace_rbus Couldn't find the matching component, returning Failure for Device.LogAgent.X_RDKCENTRAL-COM_CujoAgent_LogLevel
+2025-10-27T08:22:09 telekom: CCSPCUJOAGENT.INFO [tid=4102782] Entering main pause() loop...
+

@@ -1,0 +1,19 @@
+2025-09-10T19:48:40 telekom: PAM.WARN [tid=1025] Failed to get parameter value of 'Enable'.
+2025-09-10T19:50:03 telekom: PAM.INFO [tid=1403] EvtDispterWanIpAddrsCallback Setting current_wan_ipaddr and restarting firewall 413
+2025-09-10T19:50:04 telekom: PAM.WARN [tid=1025] -----DeviceControl_GetParamBoolValue,Trying to get parameter 'IGMPProxyEnable'
+2025-09-10T19:50:05 telekom: PAM.WARN [tid=1025] Before committing:Device.X_CISCO_COM_DeviceControl.
+2025-09-10T19:50:05 telekom: PAM.WARN [tid=1025] After committing:Device.X_CISCO_COM_DeviceControl.:0
+2025-09-10T19:50:06 telekom: PAM.WARN [tid=1025] -----DeviceControl_GetParamBoolValue,Trying to get parameter 'IGMPProxyEnable'
+2025-09-10T19:50:08 telekom: PAM.WARN [tid=1025] Before committing:Device.X_CISCO_COM_DeviceControl.
+2025-09-10T19:50:08 telekom: PAM.WARN [tid=1025] After committing:Device.X_CISCO_COM_DeviceControl.:0
+2025-09-10T19:50:09 telekom: PAM.INFO [tid=1025] CosaTimeStatusMonitor Create Time_Status_Monitor_Thread created
+2025-09-10T19:50:09 telekom: PAM.WARN [tid=1025] Before committing:Device.DeviceInfo.
+2025-09-10T19:50:09 telekom: PAM.INFO [tid=1025] provisioning_code value set with:
+2025-09-10T19:50:09 telekom: PAM.INFO [tid=1025] restore_complete value set with:
+2025-09-10T19:50:09 telekom: PAM.WARN [tid=1025] After committing:Device.DeviceInfo.:0
+2025-10-27T08:22:10 telekom: PAM.INFO [tid=1025] Notification thread created Successfully
+2025-10-27T08:22:10 telekom: PAM.INFO [tid=4102885] deviceMAC: 54b7bd50393f origMac: 54:B7:BD:50:39:3F
+2025-10-27T08:22:10 telekom: PAM.INFO [tid=4102885] Notification payload {"device_id":"mac:54b7bd50393f","status":"fully-manageable","boot-time":1761425383,"system-ready-time":1761553330}
+2025-10-27T08:22:10 telekom: PAM.INFO [tid=4102885] Notification successfully sent to parodus
+2025-10-27T08:22:13 telekom: PAM.WARN [tid=1025] Failed to get parameter value of 'AccountID'.
+

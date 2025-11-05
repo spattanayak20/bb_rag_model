@@ -1,0 +1,12 @@
+2025-10-27T08:22:07 telekom: ENROLMENTAGENT.INFO [tid=4102755] Connect to bus daemon...
+2025-10-27T08:22:07 telekom: ENROLMENTAGENT.WARN [tid=4102755] RBus is enabled
+2025-10-27T08:22:07 telekom: ENROLMENTAGENT.INFO [tid=4102755] rbus_core.c:553 Broker address: unix:///tmp/rtrouted
+2025-10-27T08:22:07 telekom: ENROLMENTAGENT.INFO [tid=4102755] connection opened for eRT.com.cisco.spvtg.ccsp.enrolmentagent
+2025-10-27T08:22:07 telekom: ENROLMENTAGENT.INFO [tid=4102755] INFO: bus_handle: 0x  933b80
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] CcspBaseIf_Register_Event_rbus : rbus_registerEvent called for event: currentSessionIDSignal
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] Succesfully retrieved the client-cert and client-priv-key from FD
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] Certificate and key exists inside FD..No BROWNFIELD migration scenario detected..
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] THEMIS_CODE_FILE is present
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] No migration required...
+2025-10-27T08:22:08 telekom: ENROLMENTAGENT.INFO [tid=4102755] Enrolment agent exiting....
+

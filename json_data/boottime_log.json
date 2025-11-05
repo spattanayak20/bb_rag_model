@@ -1,0 +1,9 @@
+[
+  {
+    "Timestamp": "2025-10-27T08:22:10",
+    "Log_type": "BootTime",
+    "Component": "BootUpTime",
+    "Boot_to_webpa_ready_uptime": "127947",
+    "Level": "INFO"
+  }
+]

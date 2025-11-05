@@ -1,0 +1,287 @@
+2025-09-10T19:48:55 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-09-10T19:49:28 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-09-10T19:49:33 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-09-10T19:49:42 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-09-10T19:49:59 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:21:41 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:21:46 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:21:55 telekom: WEBPA.ERROR [tid=29789] WEBPA: Init for parodus failed: 'Error on libparodus init. Registration failed.'
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA: Init for parodus Success..!!
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA: WebPA is now ready to process requests
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA: CID = 0 CMC = 0 Version = 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA: Webpa banckend manager is in sync with DB
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA: WPS handler thread created successfully
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: deviceMAC: 54b7bd50393f origMac: 54:B7:BD:50:39:3F
+2025-10-27T08:22:10 telekom: WEBPA.ERROR [tid=4102881] WEBPA: Failed to open cfg file in read mode creating new file /nvram/webpa_cfg.json
+2025-10-27T08:22:10 telekom: WEBPA.ERROR [tid=4102881] WEBPA: fread failed.
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: checkIfSystemReady(): ret 100, val 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification payload: {"device_id":"mac:54b7bd50393f","status":"operational","boot-time":"1761425383","provisioningCode":""}
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: Checked CR - System is ready, proceed with component caching
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification successfully sent to parodus
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Register event RadioApplyDone, param value=RadioApplyDone,com.cisco.spvtg.ccsp.webpaagent,true Return value:: 100
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Inside initNotifyTaskWPS()
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Register event WPS-STATUS, param value=WPS-STATUS,com.cisco.spvtg.ccsp.webpaagent,true Return value:: 100
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA:  return value of json_object_put 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=29789] WEBPA:  return value of json_object_put 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: systemReadyTime is 1761553330
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Received reboot_reason as:factory-reset
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Send factory reset notification to server, reboot reason is factory-reset
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: oldCMC is 0 and newCMC value is 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: Access data was transmitted by the configuration service
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ccspRetStatus is 100
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: Device manageable notification processed
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: The device running on firmware version 004.011.078 has finished the booting process successfully
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[0].comp_id = 0,ComponentValArray[cnt].comp_size = 2, ComponentValArray[0].obj_name = Device.WiFi., ComponentValArray[0].comp_name = eRT.com.cisco.spvtg.ccsp.stateinfomanager, ComponentValArray[0].dbus_path = eRT.com.cisco.spvtg.ccsp.stateinfomanager
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[1].comp_id = 1,ComponentValArray[cnt].comp_size = 3, ComponentValArray[1].obj_name = Device.DeviceInfo., ComponentValArray[1].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[1].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.ERROR [tid=4102878] WEBPA: ---Failed to get component info for object Device.GatewayInfo.---: ret = 102, size = 0, Adding into failedCompList....
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: failedCompList[0] : Device.GatewayInfo.
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[2].comp_id = 2,ComponentValArray[cnt].comp_size = 1, ComponentValArray[2].obj_name = Device.Time., ComponentValArray[2].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[2].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[3].comp_id = 3,ComponentValArray[cnt].comp_size = 1, ComponentValArray[3].obj_name = Device.UserInterface., ComponentValArray[3].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[3].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[4].comp_id = 4,ComponentValArray[cnt].comp_size = 1, ComponentValArray[4].obj_name = Device.InterfaceStack., ComponentValArray[4].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[4].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[5].comp_id = 5,ComponentValArray[cnt].comp_size = 2, ComponentValArray[5].obj_name = Device.Ethernet., ComponentValArray[5].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[5].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[6].comp_id = 6,ComponentValArray[cnt].comp_size = 1, ComponentValArray[6].obj_name = Device.PPP., ComponentValArray[6].comp_name = eRT.com.cisco.spvtg.ccsp.pppmanager, ComponentValArray[6].dbus_path = eRT.com.cisco.spvtg.ccsp.pppmanager
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[7].comp_id = 7,ComponentValArray[cnt].comp_size = 2, ComponentValArray[7].obj_name = Device.IP., ComponentValArray[7].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[7].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[8].comp_id = 8,ComponentValArray[cnt].comp_size = 1, ComponentValArray[8].obj_name = Device.Routing., ComponentValArray[8].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[8].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[9].comp_id = 9,ComponentValArray[cnt].comp_size = 2, ComponentValArray[9].obj_name = Device.DNS., ComponentValArray[9].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[9].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[10].comp_id = 10,ComponentValArray[cnt].comp_size = 1, ComponentValArray[10].obj_name = Device.Firewall., ComponentValArray[10].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[10].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[11].comp_id = 11,ComponentValArray[cnt].comp_size = 1, ComponentValArray[11].obj_name = Device.NAT., ComponentValArray[11].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[11].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[12].comp_id = 12,ComponentValArray[cnt].comp_size = 1, ComponentValArray[12].obj_name = Device.DHCPv4., ComponentValArray[12].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[12].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[13].comp_id = 13,ComponentValArray[cnt].comp_size = 2, ComponentValArray[13].obj_name = Device.DHCPv6., ComponentValArray[13].comp_name = eRT.com.cisco.spvtg.ccsp.wanmanager, ComponentValArray[13].dbus_path = eRT.com.cisco.spvtg.ccsp.wanmanager
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[14].comp_id = 14,ComponentValArray[cnt].comp_size = 1, ComponentValArray[14].obj_name = Device.Users., ComponentValArray[14].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[14].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[15].comp_id = 15,ComponentValArray[cnt].comp_size = 1, ComponentValArray[15].obj_name = Device.UPnP., ComponentValArray[15].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[15].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[16].comp_id = 16,ComponentValArray[cnt].comp_size = 1, ComponentValArray[16].obj_name = Device.X_CISCO_COM_DDNS., ComponentValArray[16].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[16].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[17].comp_id = 17,ComponentValArray[cnt].comp_size = 1, ComponentValArray[17].obj_name = Device.X_CISCO_COM_Security., ComponentValArray[17].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[17].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[18].comp_id = 18,ComponentValArray[cnt].comp_size = 1, ComponentValArray[18].obj_name = Device.X_CISCO_COM_DeviceControl., ComponentValArray[18].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[18].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[19].comp_id = 19,ComponentValArray[cnt].comp_size = 1, ComponentValArray[19].obj_name = Device.Bridging., ComponentValArray[19].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[19].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: psm_set success ret 100 for parameter X_COMCAST-COM_CMC and value 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Access data was transmitted by the configuration service
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: ccspRetStatus is 100
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully Set CMC to 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification payload: {"device_id":"mac:54b7bd50393f","cmc":1,"cid":"0","reboot_reason":"factory-reset"}
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification successfully sent to parodus
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.pam, dbusPath : eRT.com.cisco.spvtg.ccsp.pam, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[20].comp_id = 20,ComponentValArray[cnt].comp_size = 1, ComponentValArray[20].obj_name = Device.RouterAdvertisement., ComponentValArray[20].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[20].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[21].comp_id = 21,ComponentValArray[cnt].comp_size = 1, ComponentValArray[21].obj_name = Device.NeighborDiscovery., ComponentValArray[21].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[21].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[22].comp_id = 22,ComponentValArray[cnt].comp_size = 1, ComponentValArray[22].obj_name = Device.IPv6rd., ComponentValArray[22].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[22].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[23].comp_id = 23,ComponentValArray[cnt].comp_size = 1, ComponentValArray[23].obj_name = Device.X_CISCO_COM_MLD., ComponentValArray[23].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[23].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[24].comp_id = 24,ComponentValArray[cnt].comp_size = 1, ComponentValArray[24].obj_name = Device.X_CISCO_COM_Diagnostics., ComponentValArray[24].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[24].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[25].comp_id = 25,ComponentValArray[cnt].comp_size = 1, ComponentValArray[25].obj_name = Device.X_CISCO_COM_MultiLAN., ComponentValArray[25].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[25].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[26].comp_id = 26,ComponentValArray[cnt].comp_size = 1, ComponentValArray[26].obj_name = Device.X_CISCO_COM_GRE., ComponentValArray[26].comp_name = eRT.com.cisco.spvtg.ccsp.pam, ComponentValArray[26].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[27].comp_id = 27,ComponentValArray[cnt].comp_size = 1, ComponentValArray[27].obj_name = Device.Hosts., ComponentValArray[27].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, ComponentValArray[27].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[28].comp_id = 28,ComponentValArray[cnt].comp_size = 1, ComponentValArray[28].obj_name = Device.ManagementServer., ComponentValArray[28].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, ComponentValArray[28].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[29].comp_id = 29,ComponentValArray[cnt].comp_size = 1, ComponentValArray[29].obj_name = Device.XHosts., ComponentValArray[29].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, ComponentValArray[29].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[30].comp_id = 30,ComponentValArray[cnt].comp_size = 1, ComponentValArray[30].obj_name = Device.X_RDKCENTRAL-COM_Report., ComponentValArray[30].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, ComponentValArray[30].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[31].comp_id = 31,ComponentValArray[cnt].comp_size = 1, ComponentValArray[31].obj_name = Device.LogBackup., ComponentValArray[31].comp_name = eRT.com.cisco.spvtg.ccsp.tdm, ComponentValArray[31].dbus_path = eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[32].comp_id = 32,ComponentValArray[cnt].comp_size = 1, ComponentValArray[32].obj_name = Device.NotifyComponent., ComponentValArray[32].comp_name = eRT.com.cisco.spvtg.ccsp.notifycomponent, ComponentValArray[32].dbus_path = eRT.com.cisco.spvtg.ccsp.notifycomponent
+2025-10-27T08:22:10 telekom: WEBPA.ERROR [tid=4102878] WEBPA: ---Failed to get component info for object Device.LogAgent.---: ret = 102, size = 0, Adding into failedCompList....
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: failedCompList[1] : Device.LogAgent.
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[33].comp_id = 33,ComponentValArray[cnt].comp_size = 1, ComponentValArray[33].obj_name = Device.X_RDKCENTRAL-COM_Webpa., ComponentValArray[33].comp_name = eRT.com.cisco.spvtg.ccsp.webpaagent, ComponentValArray[33].dbus_path = eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: oldFirmwareVer :, cur_firmware_ver value :004.011.078
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Added/Updated Firmware version details to WebPA config file
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: ComponentValArray[34].comp_id = 34,ComponentValArray[cnt].comp_size = 1, ComponentValArray[34].obj_name = Device.Webpa., ComponentValArray[34].comp_name = eRT.com.cisco.spvtg.ccsp.webpaagent, ComponentValArray[34].dbus_path = eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[0].comp_id = 0,SubComponentValArray[i].comp_size = 1, SubComponentValArray[0].obj_name = Device.DeviceInfo.NetworkProperties., SubComponentValArray[0].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[0].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[1].comp_id = 1,SubComponentValArray[i].comp_size = 1, SubComponentValArray[1].obj_name = Device.IP.Diagnostics., SubComponentValArray[1].comp_name = eRT.com.cisco.spvtg.ccsp.tdm, SubComponentValArray[1].dbus_path = eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[2].comp_id = 2,SubComponentValArray[i].comp_size = 1, SubComponentValArray[2].obj_name = Device.IP.Interface., SubComponentValArray[2].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[2].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: CompName = eRT.com.cisco.spvtg.ccsp.webpaagent, dbusPath : eRT.com.cisco.spvtg.ccsp.webpaagent, paramCount = 1
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[3].comp_id = 3,SubComponentValArray[i].comp_size = 1, SubComponentValArray[3].obj_name = Device.DNS.Diagnostics., SubComponentValArray[3].comp_name = eRT.com.cisco.spvtg.ccsp.tdm, SubComponentValArray[3].dbus_path = eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[4].comp_id = 4,SubComponentValArray[i].comp_size = 1, SubComponentValArray[4].obj_name = Device.DNS.Client., SubComponentValArray[4].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[4].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[5].comp_id = 5,SubComponentValArray[i].comp_size = 1, SubComponentValArray[5].obj_name = Device.DeviceInfo.VendorConfigFile., SubComponentValArray[5].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[5].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[6].comp_id = 6,SubComponentValArray[i].comp_size = 1, SubComponentValArray[6].obj_name = Device.DeviceInfo.MemoryStatus., SubComponentValArray[6].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[6].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[7].comp_id = 7,SubComponentValArray[i].comp_size = 1, SubComponentValArray[7].obj_name = Device.DeviceInfo.ProcessStatus., SubComponentValArray[7].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[7].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[8].comp_id = 8,SubComponentValArray[i].comp_size = 1, SubComponentValArray[8].obj_name = Device.DeviceInfo.Webpa., SubComponentValArray[8].comp_name = eRT.com.cisco.spvtg.ccsp.webpaagent, SubComponentValArray[8].dbus_path = eRT.com.cisco.spvtg.ccsp.webpaagent
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[9].comp_id = 9,SubComponentValArray[i].comp_size = 1, SubComponentValArray[9].obj_name = Device.DeviceInfo.X_RDKCENTRAL-COM., SubComponentValArray[9].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[9].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[10].comp_id = 10,SubComponentValArray[i].comp_size = 2, SubComponentValArray[10].obj_name = Device.DeviceInfo.X_RDKCENTRAL-COM_xOpsDeviceMgmt., SubComponentValArray[10].comp_name = eRT.com.cisco.spvtg.ccsp.pam, SubComponentValArray[10].dbus_path = eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[11].comp_id = 11,SubComponentValArray[i].comp_size = 1, SubComponentValArray[11].obj_name = Device.X_RDKCENTRAL-COM_Report.NetworkDevicesStatus., SubComponentValArray[11].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, SubComponentValArray[11].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: SubComponentValArray[12].comp_id = 12,SubComponentValArray[i].comp_size = 1, SubComponentValArray[12].obj_name = Device.X_RDKCENTRAL-COM_Report.NetworkDevicesTraffic., SubComponentValArray[12].comp_name = eRT.com.cisco.spvtg.ccsp.lmlite, SubComponentValArray[12].dbus_path = eRT.com.cisco.spvtg.ccsp.lmlite
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102878] WEBPA: -------- retrying failed component caching -------
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: psm_set success ret 100 for parameter X_COMCAST-COM_CMC and value 33
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Access data was transmitted by the configuration service
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: ccspRetStatus is 100
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully Set CMC to 33
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification payload: {"device_id":"mac:54b7bd50393f","cmc":33,"cid":"0"}
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Notification successfully sent to parodus
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: setInitialNotify max_retry_sleep is 127
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.notifycomponent, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.notifycomponent
+2025-10-27T08:22:10 telekom: WEBPA.ERROR [tid=4102878] WEBPA: ------------Failed to get component info for object Device.GatewayInfo.----------: ret = 102, size = 0, retrying .... 2 ...
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NotifyComponent.X_RDKCENTRAL-COM_Connected-Client ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.Bridging.Bridge.1.Port.8.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.Bridging.Bridge.2.Port.2.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DeviceInfo.X_COMCAST_COM_xfinitywifiEnable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10001.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10001.Security.X_COMCAST-COM_KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10001.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10001.X_CISCO_COM_MACFilter.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10001.X_CISCO_COM_MACFilter.FilterAsBlackList ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10101.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10101.Security.X_COMCAST-COM_KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10101.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10101.X_CISCO_COM_MACFilter.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10101.X_CISCO_COM_MACFilter.FilterAsBlackList ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10002.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10002.Security.X_COMCAST-COM_KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10002.Security.KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10002.Security.PreSharedKey ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10102.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10102.Security.X_COMCAST-COM_KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10102.Security.KeyPassphrase ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10102.Security.PreSharedKey ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10000.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10100.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10001.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10001.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10101.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10101.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10002.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10002.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10102.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10102.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanMode ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FilterAnonymousInternetRequests ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FilterHTTP ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FilterIdent ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FilterMulticast ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FilterP2P ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_Security.Firewall.FirewallLevel ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanIPAddress ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.X_CISCO_COM_DeviceControl.LanManagementEntry.1.LanSubnetMask ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DHCPv4.Server.Pool.1.MinAddress ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DHCPv4.Server.Pool.1.MaxAddress ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DHCPv4.Server.Pool.1.LeaseTime ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NAT.X_CISCO_COM_DMZ.Enable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NAT.X_CISCO_COM_DMZ.InternalIP ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NAT.X_CISCO_COM_DMZ.IPv6Host ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NAT.X_Comcast_com_EnablePortMapping ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DeviceInfo.X_RDKCENTRAL-COM_CloudUIEnable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.pam, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.pam
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.DeviceInfo.X_RDKCENTRAL-COM_AkerEnable ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.notifycomponent, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.notifycomponent
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.NotifyComponent.X_RDKCENTRAL-COM_PresenceNotification ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.X_CISCO_COM_FactoryResetRadioAndAp ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10003.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10103.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10005.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10105.SSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10003.Status ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10103.Status ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10005.Status ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10105.Status ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10003.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10103.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10005.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10105.SSIDAdvertisementEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10003.Security.RadiusServerIPAddr ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10103.Security.RadiusServerIPAddr ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10005.Security.RadiusServerIPAddr ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10105.Security.RadiusServerIPAddr ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10003.BSSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10103.BSSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10005.BSSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.SSID.10105.BSSID ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10003.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10103.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10005.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.AccessPoint.10105.Security.ModeEnabled ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10000.Channel ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10100.Channel ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10000.OperatingFrequencyBand ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10100.OperatingFrequencyBand ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10000.OperatingChannelBandwidth ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.wifi, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.wifi
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.WiFi.Radio.10100.OperatingChannelBandwidth ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.tdm, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.IP.Diagnostics.IPPing.DiagnosticsState ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.tdm, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.IP.Diagnostics.DownloadDiagnostics.DiagnosticsState ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: compName[0] : eRT.com.cisco.spvtg.ccsp.tdm, dbusPath[0] : eRT.com.cisco.spvtg.ccsp.tdm
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set notification ON for parameter : Device.IP.Diagnostics.UploadDiagnostics.DiagnosticsState ret: 0
+2025-10-27T08:22:10 telekom: WEBPA.INFO [tid=4102881] WEBPA: Successfully set initial notifications
+2025-10-27T08:22:20 telekom: WEBPA.ERROR [tid=4102878] WEBPA: ------------Failed to get component info for object Device.GatewayInfo.----------: ret = 102, size = 0, retrying .... 3 ...
+

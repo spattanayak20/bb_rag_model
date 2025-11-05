@@ -1,0 +1,178 @@
+modifyFileWithTimestamp()
+tar logs from backupAllLogs
+./
+./2025-09-10-19-48-39_zebra.log
+./2025-09-10-19-48-39_wifihealth.txt
+./2025-09-10-19-48-39_wifi_vendor_hal.log
+./2025-09-10-19-48-39_wifi_vendor_driver.log
+./2025-09-10-19-48-39_wifi_vendor_apps.log.1
+./2025-09-10-19-48-39_wifi_vendor_apps.log
+./2025-09-10-19-48-39_wifi_snapshot.txt
+./2025-09-10-19-48-39_version.txt
+./2025-09-10-19-48-39_user.1
+./2025-09-10-19-48-39_user
+./2025-09-10-19-48-39_telemetry_marker.txt
+./2025-09-10-19-48-39_telemetry2_0.txt.0
+./2025-09-10-19-48-39_telemetry2_0.txt
+./2025-09-10-19-48-39_systemdLog.txt
+./2025-09-10-19-48-39_syslog.txt.1
+./2025-09-10-19-48-39_syslog.txt
+./2025-09-10-19-48-39_sshlogs.txt
+./2025-09-10-19-48-39_rtrouted.log
+./2025-09-10-19-48-39_ocsp-support.log
+./2025-09-10-19-48-39_network_snapshot.txt
+./2025-09-10-19-48-39_messages
+./2025-09-10-19-48-39_memory_cache.txt
+./2025-09-10-19-48-39_local7notice
+./2025-09-10-19-48-39_lighttpd.error.log
+./2025-09-10-19-48-39_lighttpd.access.log
+./2025-09-10-19-48-39_kernel
+./2025-09-10-19-48-39_dibbler-server.log
+./2025-09-10-19-48-39_dcmscript.log
+./2025-09-10-19-48-39_core_log.txt
+./2025-09-10-19-48-39_client.sh-log
+./2025-09-10-19-48-39_XDSLMANAGERLog.txt
+./2025-09-10-19-48-39_WiFilog.txt
+./2025-09-10-19-48-39_WEBPAlog.txt
+./2025-09-10-19-48-39_WANMANAGERLog.txt
+./2025-09-10-19-48-39_VPNManagerLog.txt
+./2025-09-10-19-48-39_VLANManagerLog.txt
+./2025-09-10-19-48-39_TELCOVOICEMANAGERLog.txt
+./2025-09-10-19-48-39_TDMlog.txt
+./2025-09-10-19-48-39_SpeedtestLog.txt
+./2025-09-10-19-48-39_SmartHomeAgentLog.txt
+./2025-09-10-19-48-39_SelfHeal.txt.0
+./2025-09-10-19-48-39_STATEINFOMANAGERLog.txt
+./2025-09-10-19-48-39_RXTX100Log.txt
+./2025-09-10-19-48-39_RTMessagelog.txt
+./2025-09-10-19-48-39_PSMlog.txt
+./2025-09-10-19-48-39_PPPManagerLog.txt
+./2025-09-10-19-48-39_PAMlog.txt
+./2025-09-10-19-48-39_OnBoardingLog.txt.0
+./2025-09-10-19-48-39_NOTIFYLog.txt
+./2025-09-10-19-48-39_MnetDebug.txt
+./2025-09-10-19-48-39_LM.txt
+./2025-09-10-19-48-39_IPv6PrivacyLog.txt
+./2025-09-10-19-48-39_GponManagerLog.txt
+./2025-09-10-19-48-39_FirewallDebug.txt
+./2025-09-10-19-48-39_ETHAGENTLog.txt
+./2025-09-10-19-48-39_Consolelog.txt.0
+./2025-09-10-19-48-39_CellularManagerLog.txt.0
+./2025-09-10-19-48-39_CELLULARMANAGERLog.txt
+./2025-09-10-19-48-39_BootTime.log
+./2025-09-10-19-48-39_ArmConsolelog.txt.0
+2025-09-10T19:48:40 getPartnerId() called from: /rdklogger/uploadRDKBLogs.sh -  partner_id retrieved from syscfg.db : telekom-de-test
+urn:settings:LogUploadSettings:UploadRepository' is not found in DCMSettings.conf
+ifconfig: erouter0: error fetching interface information: Device not found
+2025-09-10T19:48:40 UPLOAD_LOGS val is true
+2025-09-10T19:48:40 Log upload is enabled
+2025-09-10T19:48:40 logupload: getMtlsCreds returned 
+2025-09-10T19:48:40 The parameters are - arg1:HTTP arg2:https://ssr.ccp.xcal.tv/cgi-bin/rdkb.cgi arg3:false arg4: arg5: arg6:/tmp/logs/
+2025-09-10T19:48:40 arg 6 upload path /tmp/logs/
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+2025-09-10T19:48:41 WAN is down, waiting for Upload LOGS
+2025-09-10T19:48:41 /nvram/preservelog/ already has 2 .tgz files — skipping copy.
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+ifconfig: erouter0: error fetching interface information: Device not found
+2025-09-10T19:50:04 files to be uploaded from the backup path  : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz
+54B7BD50393F_Logs_2025-09-09-08-51-30_.tgz   :/nvram/preservelog/
+2025-09-10T19:50:04 files to be uploaded is : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz
+54B7BD50393F_Logs_2025-09-09-08-51-30_.tgz
+grep: /tmp/DCMresponse.txt: No such file or directory
+2025-09-10T19:50:04 Only Direct connection is available
+2025-09-10T19:50:04 Upload file is : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz
+2025-09-10T19:50:04 File to be uploaded: 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz
+2025-09-10T19:50:04 System Uptime is  19:50:04 up 1 day, 11:31,  load average: 9.31, 9.09, 9.15
+2025-09-10T19:50:04 S3 URL is : https://ssr.ccp.xcal.tv/cgi-bin/rdkb.cgi
+RFC_EncryptCloudUpload_Enable:false
+2025-09-10T19:50:04 Trying Direct Communication
+killall: ntpd: no process killed
+2025-09-10T19:50:04 getPartnerId() called from: /rdklogger/uploadRDKBLogs.sh -  partner_id retrieved from syscfg.db : telekom-de-test
+2025-09-10T19:50:05 Log file Size is : 159.0K	telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 
+2025-09-10T19:50:05 Trial 0 for DIRECT ...
+2025-09-10T19:50:05 CURL command is : curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100
+2025-09-10T19:50:05 CURL_CMD: curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     02025-09-10T19:50:05 files to be uploaded from the backup path  : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz   :/tmp/logs/
+2025-09-10T19:50:05 files to be uploaded is : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz
+grep: /tmp/DCMresponse.txt: No such file or directory
+2025-09-10T19:50:05 Only Direct connection is available
+2025-09-10T19:50:05 Upload file is : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz
+2025-09-10T19:50:05 File to be uploaded: 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz
+2025-09-10T19:50:05 System Uptime is  19:50:05 up 1 day, 11:31,  load average: 9.44, 9.13, 9.16
+2025-09-10T19:50:05 S3 URL is : https://ssr.ccp.xcal.tv/cgi-bin/rdkb.cgi
+RFC_EncryptCloudUpload_Enable:false
+2025-09-10T19:50:05 Trying Direct Communication
+2025-09-10T19:50:05 getPartnerId() called from: /rdklogger/uploadRDKBLogs.sh -  partner_id retrieved from syscfg.db : telekom-de-test
+2025-09-10T19:50:05 Log file Size is : 140.0K	telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 
+2025-09-10T19:50:05 Trial 0 for DIRECT ...
+2025-09-10T19:50:05 CURL command is : curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100
+2025-09-10T19:50:05 CURL_CMD: curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 46  137k    0     0   46 65535      0   148k --:--:-- --:--:-- --:--:--  148k100  158k    0     0  100  158k      0   176k --:--:-- --:--:-- --:--:--  176k100  159k  100   106  100  158k     83   124k  0:00:01  0:00:01 --:--:--  124k
+2025-09-10T19:50:06 http_code is :200 and HTTP code is : {"message":"File uploaded successfully","id":"68ff2b7ba39ede4e9f83b0ab","timeStamp":"27/10/2025 08:21:15"}200
+2025-09-10T19:50:06 X-TRACKING-ID :68ff2b7aebf5a5c65ee5797fe34968cf
+2025-09-10T19:50:06 HTTP log Rotation upload succeded!!!!!!!!!!!!!!!!!
+2025-09-10T19:50:06 LOGS UPLOADED SUCCESSFULLY, RETURN CODE: 200
+2025-09-10T19:50:06 Wan up uploading backup logs /nvram/preservelog/ 
+100  137k  100   106  100  137k    109   141k --:--:-- --:--:-- --:--:--  141k
+2025-09-10T19:50:06 http_code is :200 and HTTP code is : {"message":"File uploaded successfully","id":"68ff2b7ba39ede4e9f83b0ac","timeStamp":"27/10/2025 08:21:15"}200
+2025-09-10T19:50:06 HTTP log Rotation upload succeded!!!!!!!!!!!!!!!!!
+2025-09-10T19:50:06 LOGS UPLOADED SUCCESSFULLY, RETURN CODE: 200
+2025-09-10T19:50:06 Wan up uploading backup logs /tmp/logs/ 
+rm: can't remove '/rdklogs/uploading': No such file or directory
+rm: can't remove '/nvram/waitingforupload': No such file or directory
+2025-09-10T19:50:07 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /nvram/preservelog/
+2025-09-10T19:50:07 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /tmp/logs/
+2025-09-10T19:50:08 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /tmp/logs/
+/etc/utopia/service.d/service_ntpd.sh: line 366: [0;32mCR: command not found
+restrict default: KOD does nothing without LIMITED.
+2025-09-10T19:50:11 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /tmp/logs/
+ntpd: time set +4019468.759770s
+2025-10-27T08:21:45 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /nvram/preservelog/
+2025-10-27T08:21:45 /nvram/waitingforupload file is not present,so the backup logs are not uploaded from /tmp/logs/
+killall: ntpd: no process killed
+/etc/utopia/service.d/service_ntpd.sh: line 431: [0;32mCR: command not found
+/etc/firmwareSched.sh: line 136: kill: (4102626) - No such process
+251027-08:22:08.845052 getAccountId() called from: /lib/rdk/DCMscript.sh -  partner_id retrieved from syscfg.db : telekom-de-test
+2025-10-27T08:22:09 DCMscript getMtlsCreds returned 
+/etc/firmwareSched.sh: line 136: kill: (4102921) - No such process
+grep: /fss/gw/version.txt: No such file or directory
+2025-10-27T08:22:13 XCONF
+2025-10-27T08:22:13 XCONF SCRIPT : Device retrieves firmware update from url=https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/
+2025-10-27T08:22:13 XCONF SCRIPT : erouter0 has an ipv4 address of 100.67.100.131 or an ipv6 address of 
+FWExclusion status is : 
+2025-10-27T08:22:13 XCONF SCRIPT : env is  and xconf url  is https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/
+2025-10-27T08:22:13 XCONF SCRIPT : CURRENT VERSION : 004.011.078; CURRENT MAC  : 54:B7:BD:50:39:3F; CURRENT DATE : Mon Oct 27 08:22:13 UTC 2025; MODEL : DT-HGW01A-ARC
+251027-08:22:13.698698 getAccountId() called from: /usr/sbin/bcm_firmwareDwnld.sh -  partner_id retrieved from syscfg.db : telekom-de-test
+251027-08:22:13.764053 getAccountId() called from: /usr/sbin/bcm_firmwareDwnld.sh -  account_id is not available from syscfg.db or tr181 param, defaulting to Unknown...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   426  100   426    0     0    804      0 --:--:-- --:--:-- --:--:--   805
+

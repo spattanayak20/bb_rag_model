@@ -1,0 +1,21 @@
+2025-09-10T19:48:42 telekom: WANMANAGER.INFO [tid=4096828] DmlHandlePPPCreateRequestThread 1522 Successfully created PPP DATA interface
+2025-09-10T19:50:03 telekom: WANMANAGER.INFO [tid=1099] WanManagerSyseventHandler 519 - received notification event wan_service-status:started
+2025-09-10T19:50:03 telekom: WANMANAGER.ERROR [tid=1099] WanManagerSyseventHandler 628 - received notification event wan_service-status:started
+2025-09-10T19:50:03 telekom: WANMANAGER.INFO [tid=1099] WanManagerSyseventHandler 519 - received notification event pppoe-status:up
+2025-09-10T19:50:03 telekom: WANMANAGER.INFO [tid=4096535] Setting WAN state to rdkb_ipv4_up
+2025-09-10T19:50:03 telekom: WANMANAGER.INFO [tid=4096535]  wan_state_obtaining_ip_addresses 2058 - Trigger Notify_change for WAN_IP Retrieved
+2025-09-10T19:50:03 telekom: WANMANAGER.INFO [tid=4096535] wan_state_obtaining_ip_addresses 2069 - successfully set syscfg wan_physical_ifname=eth0.8
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=4096535] updateInterfaceToVoiceManager 3250 - Successfully set [erouter0] to VoiceManager
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=1020] State_ScanningInterface 1243: Interface validated
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=1020] Transition_InterfaceValidated 940: setting Interface index:3, ActiveLink = TRUE and saving it in PSM
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=1020] Transition_InterfaceValidated 982: Interface Name  : eth0.8
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=1020] Transition_InterfaceValidated 983 Enable  packet accelerator
+2025-09-10T19:50:04 telekom: WANMANAGER.INFO [tid=1020] Transition_InterfaceValidated 989: stopping timer
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1099] WanMgr_UpdateDataVirtIfStatus-2399 -Successfully updated Vif status to 4
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1099] WanManagerSyseventHandler 519 - received notification event wan-status:started
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1099] ****************************************************
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1099]     Lan Status = started   Wan Status = started
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1099] ****************************************************
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1020] State_InterfaceReconfiguration 1329: Hardware reconfiguration not required
+2025-09-10T19:50:09 telekom: WANMANAGER.INFO [tid=1020] Transition_ActivatingInterface 1075: moving to state State_WanInterfaceActive()
+

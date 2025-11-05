@@ -1,0 +1,7 @@
+2025-09-10T19:50:02 ZEBRA: warning: PtP interface erouter0 with addr 100.67.100.131/32 needs a peer address
+2025-09-10T19:50:04 ZEBRA: sigusr1:191 SIGUSR1 Received
+2025-09-10T19:50:04 ZEBRA: Clearing RDNSS:fe80::1
+2025-09-10T19:50:04 ZEBRA: RDNSS: Add fe80::1
+2025-09-10T19:50:04 ZEBRA: IRDP: Interface is already active brlan0
+2025-09-10T19:50:04 ZEBRA: IRDP: Interface is already active brlan1
+

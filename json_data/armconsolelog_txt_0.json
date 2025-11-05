@@ -1,0 +1,72 @@
+[
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "/etc/resolv.dnsmasq is not empty",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "dnsCallback Status = 0",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "NAPTR records found",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "SRV records found",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP address type is 2",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.146.197",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "dnsCallback Status = 1",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "No AAAA records found",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.147.5",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "ArmConsolelog",
+    "Log_text": "IP adress is 217.0.147.197",
+    "Component": "ArmConsole",
+    "Level": "INFO"
+  }
+]

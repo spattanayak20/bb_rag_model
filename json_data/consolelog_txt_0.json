@@ -1,0 +1,926 @@
+[
+  {
+    "Timestamp": "2025-10-27T08:22:13",
+    "Log_type": "Consolelog",
+    "Log_text": "XCONF",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:22:13",
+    "Log_type": "Consolelog",
+    "Log_text": "XCONF SCRIPT : Device retrieves firmware update from url=https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:22:13",
+    "Log_type": "Consolelog",
+    "Log_text": "XCONF SCRIPT : erouter0 has an ipv4 address of 100.67.100.131 or an ipv6 address of",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:22:13",
+    "Log_type": "Consolelog",
+    "Log_text": "XCONF SCRIPT : env is  and xconf url  is https://xconf-dataservice.telekom-de.preprod.rdk.rdkf.io/service/xconf/swu/stb/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:22:13",
+    "Log_type": "Consolelog",
+    "Log_text": "XCONF SCRIPT : CURRENT VERSION : 004.011.078; CURRENT MAC  : 54:B7:BD:50:39:3F; CURRENT DATE : Mon Oct 27 08:22:13 UTC 2025; MODEL : DT-HGW01A-ARC",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:22:09",
+    "Log_type": "Consolelog",
+    "Log_text": "DCMscript getMtlsCreds returned",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:21:45",
+    "Log_type": "Consolelog",
+    "Log_text": "/nvram/waitingforupload file is not present,so the backup logs are not uploaded from /nvram/preservelog/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-10-27T08:21:45",
+    "Log_type": "Consolelog",
+    "Log_text": "/nvram/waitingforupload file is not present,so the backup logs are not uploaded from /tmp/logs/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "http_code is :200 and HTTP code is : {\"message\":\"File uploaded successfully\",\"id\":\"68ff2b7ba39ede4e9f83b0ab\",\"timeStamp\":\"27/10/2025 08:21:15\"}200",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "X-TRACKING-ID :68ff2b7aebf5a5c65ee5797fe34968cf",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "HTTP log Rotation upload succeded!!!!!!!!!!!!!!!!!",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "LOGS UPLOADED SUCCESSFULLY, RETURN CODE: 200",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "Wan up uploading backup logs /nvram/preservelog/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "http_code is :200 and HTTP code is : {\"message\":\"File uploaded successfully\",\"id\":\"68ff2b7ba39ede4e9f83b0ac\",\"timeStamp\":\"27/10/2025 08:21:15\"}200",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:06",
+    "Log_type": "Consolelog",
+    "Log_text": "Wan up uploading backup logs /tmp/logs/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "getPartnerId() called from: /rdklogger/uploadRDKBLogs.sh -  partner_id retrieved from syscfg.db : telekom-de-test",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Only Direct connection is available",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "S3 URL is : https://ssr.ccp.xcal.tv/cgi-bin/rdkb.cgi",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Trying Direct Communication",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Log file Size is : 159.0K\ttelekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Trial 0 for DIRECT ...",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "CURL command is : curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "CURL_CMD: curl  --dump-header /tmp/track.txt --tlsv1.2 -w '%{http_code}\\n' --cacert /certs/ca-certs.pem --key /certs/client.key --cert /certs/client.crt -F file=@telekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz 'https://crashupload.telekom-de.preprod.rdk.rdkf.io/v1/crash/log/' --connect-timeout 100 -m 100",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "files to be uploaded from the backup path  : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz   :/tmp/logs/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "files to be uploaded is : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Upload file is : 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "File to be uploaded: 54B7BD50393F_Logs_2025-09-10-19-48-39_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "System Uptime is  19:50:05 up 1 day, 11:31,  load average: 9.44, 9.13, 9.16",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:05",
+    "Log_type": "Consolelog",
+    "Log_text": "Log file Size is : 140.0K\ttelekom-de-test_54B7BD50393F_2025-09-10-19-50-05_CPELogs_ARCA_DT-HGW01A-ARC.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "Consolelog",
+    "Log_text": "files to be uploaded from the backup path  : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "Consolelog",
+    "Log_text": "files to be uploaded is : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "Consolelog",
+    "Log_text": "Upload file is : 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "Consolelog",
+    "Log_text": "File to be uploaded: 54B7BD50393F_Logs_2025-09-09-08-20-50_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:50:04",
+    "Log_type": "Consolelog",
+    "Log_text": "System Uptime is  19:50:04 up 1 day, 11:31,  load average: 9.31, 9.09, 9.15",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:41",
+    "Log_type": "Consolelog",
+    "Log_text": "WAN is down, waiting for Upload LOGS",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:41",
+    "Log_type": "Consolelog",
+    "Log_text": "/nvram/preservelog/ already has 2 .tgz files — skipping copy.",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:40",
+    "Log_type": "Consolelog",
+    "Log_text": "UPLOAD_LOGS val is true",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:40",
+    "Log_type": "Consolelog",
+    "Log_text": "Log upload is enabled",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:40",
+    "Log_type": "Consolelog",
+    "Log_text": "logupload: getMtlsCreds returned",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:40",
+    "Log_type": "Consolelog",
+    "Log_text": "The parameters are - arg1:HTTP arg2:https://ssr.ccp.xcal.tv/cgi-bin/rdkb.cgi arg3:false arg4: arg5: arg6:/tmp/logs/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "2025-09-10T19:48:40",
+    "Log_type": "Consolelog",
+    "Log_text": "arg 6 upload path /tmp/logs/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "modifyFileWithTimestamp()",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "tar logs from backupAllLogs",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_zebra.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifihealth.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifi_vendor_hal.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifi_vendor_driver.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifi_vendor_apps.log.1",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifi_vendor_apps.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_wifi_snapshot.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_version.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_user.1",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_user",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_telemetry_marker.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_telemetry2_0.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_telemetry2_0.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_systemdLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_syslog.txt.1",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_syslog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_sshlogs.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_rtrouted.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_ocsp-support.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_network_snapshot.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_messages",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_memory_cache.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_local7notice",
+    "Component": "Console",
+    "Level": "NOTICE"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_lighttpd.error.log",
+    "Component": "Console",
+    "Level": "ERROR"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_lighttpd.access.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_kernel",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_dibbler-server.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_dcmscript.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_core_log.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_client.sh-log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_XDSLMANAGERLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_WiFilog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_WEBPAlog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_WANMANAGERLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_VPNManagerLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_VLANManagerLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_TELCOVOICEMANAGERLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_TDMlog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_SpeedtestLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_SmartHomeAgentLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_SelfHeal.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_STATEINFOMANAGERLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_RXTX100Log.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_RTMessagelog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_PSMlog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_PPPManagerLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_PAMlog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_OnBoardingLog.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_NOTIFYLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_MnetDebug.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_LM.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_IPv6PrivacyLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_GponManagerLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_FirewallDebug.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_ETHAGENTLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_Consolelog.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_CellularManagerLog.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_CELLULARMANAGERLog.txt",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_BootTime.log",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "./2025-09-10-19-48-39_ArmConsolelog.txt.0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "urn:settings:LogUploadSettings:UploadRepository' is not found in DCMSettings.conf",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "ifconfig: erouter0: error fetching interface information: Device not found",
+    "Component": "Console",
+    "Level": "ERROR"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "54B7BD50393F_Logs_2025-09-09-08-51-30_.tgz   :/nvram/preservelog/",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "54B7BD50393F_Logs_2025-09-09-08-51-30_.tgz",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "grep: /tmp/DCMresponse.txt: No such file or directory",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "RFC_EncryptCloudUpload_Enable:false",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "killall: ntpd: no process killed",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "                                 Dload  Upload   Total   Spent    Left  Speed",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": " 46  137k    0     0   46 65535      0   148k --:--:-- --:--:-- --:--:--  148k",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "100  158k    0     0  100  158k      0   176k --:--:-- --:--:-- --:--:--  176k",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "100  159k  100   106  100  158k     83   124k  0:00:01  0:00:01 --:--:--  124k",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "100  137k  100   106  100  137k    109   141k --:--:-- --:--:-- --:--:--  141k",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "rm: can't remove '/rdklogs/uploading': No such file or directory",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "rm: can't remove '/nvram/waitingforupload': No such file or directory",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "/etc/utopia/service.d/service_ntpd.sh: line 366: \u001b[0;32mCR: command not found",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "restrict default: KOD does nothing without LIMITED.",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "ntpd: time set +4019468.759770s",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "/etc/utopia/service.d/service_ntpd.sh: line 431: \u001b[0;32mCR: command not found",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "/etc/firmwareSched.sh: line 136: kill: (4102626) - No such process",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "251027-08:22:08.845052 getAccountId() called from: /lib/rdk/DCMscript.sh -  partner_id retrieved from syscfg.db : telekom-de-test",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "/etc/firmwareSched.sh: line 136: kill: (4102921) - No such process",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "grep: /fss/gw/version.txt: No such file or directory",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "FWExclusion status is : ",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "251027-08:22:13.698698 getAccountId() called from: /usr/sbin/bcm_firmwareDwnld.sh -  partner_id retrieved from syscfg.db : telekom-de-test",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "251027-08:22:13.764053 getAccountId() called from: /usr/sbin/bcm_firmwareDwnld.sh -  account_id is not available from syscfg.db or tr181 param, defaulting to Unknown...",
+    "Component": "Console",
+    "Level": "INFO"
+  },
+  {
+    "Timestamp": "",
+    "Log_type": "Consolelog",
+    "Log_text": "100   426  100   426    0     0    804      0 --:--:-- --:--:-- --:--:--   805",
+    "Component": "Console",
+    "Level": "INFO"
+  }
+]

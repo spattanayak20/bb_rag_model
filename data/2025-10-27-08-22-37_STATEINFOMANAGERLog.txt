@@ -1,0 +1,13 @@
+2025-09-10T19:48:41 telekom: STATEINFOMANAGER.INFO [tid=561] deleteListObject-383: 9 Event is highest priority and deleting the head node
+2025-09-10T19:48:41 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:48:41 telekom: STATEINFOMANAGER.INFO [tid=4097843] pppoePhase-170: Starting the pppoePhase thread
+2025-09-10T19:48:41 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:49:19 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:49:19 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:49:57 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:49:57 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:50:02 telekom: STATEINFOMANAGER.INFO [tid=561] addListObject-345: 10 Event is already available in list
+2025-09-10T19:50:03 telekom: STATEINFOMANAGER.INFO [tid=561] setEventValues-831: WAN IP is up
+2025-09-10T19:50:03 telekom: STATEINFOMANAGER.INFO [tid=561] deleteListObject-383: 10 Event is highest priority and deleting the head node
+2025-09-10T19:50:03 telekom: STATEINFOMANAGER.INFO [tid=561] renderOnlineLed-251:  No error event DUT is online
+

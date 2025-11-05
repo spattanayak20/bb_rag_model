@@ -1,0 +1,401 @@
+2025-09-10T19:50:04 ENTERED FIREWALL, argc = 4 
+2025-09-10T19:50:04 Inside service_ev_t get_service_event
+2025-09-10T19:50:04  Process 4100455 is waiting for lock
+2025-09-10T19:50:04  Process 4100455 acquired the lock
+2025-09-10T19:50:04 Inside firewall service_init()
+2025-09-10T19:50:04 firewall service initializing
+2025-09-10T19:50:04 Inside get_options
+2025-09-10T19:50:04 Exiting get_options
+2025-09-10T19:50:04 firewall opening sysevent_fd 19, token 98806
+2025-09-10T19:50:04 Entering prepare_globals_from_configuration
+2025-09-10T19:50:04 Exiting prepare_globals_from_configuration
+2025-09-10T19:50:04 Entering firewall_lib_init
+2025-09-10T19:50:04 Exiting firewall_lib_init
+2025-09-10T19:50:04 Exiting firewall service_init()
+2025-09-10T19:50:04 Entering update_rabid_features_status 
+2025-09-10T19:50:04 Exiting update_rabid_features_status 
+2025-09-10T19:50:04 Inside Firewall service_restart () 
+2025-09-10T19:50:04 Inside firewall service_start()
+2025-09-10T19:50:04 starting firewall service
+2025-09-10T19:50:04 Inside prepare_ipv4_firewall 
+2025-09-10T19:50:04 Entering prepare_enabled_ipv4_firewall 
+2025-09-10T19:50:04 Entering prepare_subtables 
+2025-09-10T19:50:04 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:04 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:04 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:04 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:04 Entering prepare_multinet_prerouting_raw
+2025-09-10T19:50:04 Entering isMultiLANL3Instance
+2025-09-10T19:50:04 Getting dmsb.l3net.4.EthLink value from psm
+2025-09-10T19:50:04 value is 1
+2025-09-10T19:50:04 Getting dmsb.EthLink.1.l2net value from psm
+2025-09-10T19:50:04 value is 1
+2025-09-10T19:50:04 Entering isMultiLANL2Instance
+2025-09-10T19:50:04 Getting dmsb.l2net.1.Alias value from psm
+2025-09-10T19:50:04 value is Primary Bridge
+2025-09-10T19:50:04 Entering isMultiLANL3Instance
+2025-09-10T19:50:04 Getting dmsb.l3net.5.EthLink value from psm
+2025-09-10T19:50:04 value is 2
+2025-09-10T19:50:04 Getting dmsb.EthLink.2.l2net value from psm
+2025-09-10T19:50:04 value is 2
+2025-09-10T19:50:04 Entering isMultiLANL2Instance
+2025-09-10T19:50:04 Getting dmsb.l2net.2.Alias value from psm
+2025-09-10T19:50:04 value is Home Security network
+2025-09-10T19:50:04 Exiting prepare_multinet_prerouting_raw
+2025-09-10T19:50:04 Entering do_lan2wan_helpers
+2025-09-10T19:50:04 Enabling PPTP passthrough helper
+2025-09-10T19:50:04 Enabling IRC passthrough helper
+2025-09-10T19:50:04 Exiting do_lan2wan_helpers
+2025-09-10T19:50:09 Entering prepare_rabid_rules 
+2025-09-10T19:50:09 Exiting prepare_rabid_rules 
+2025-09-10T19:50:09 Entering do_openPorts
+2025-09-10T19:50:09 Exiting do_openPorts
+2025-09-10T19:50:09 Entering do_OpenVideoAnalyticsPort
+2025-09-10T19:50:09 Exiting do_OpenVideoAnalyticsPort
+2025-09-10T19:50:09 Entering do_webui_rate_limit
+2025-09-10T19:50:09 Exiting do_webui_rate_limit
+2025-09-10T19:50:09 Entering filterPortMap
+2025-09-10T19:50:09 Exiting filterPortMap
+2025-09-10T19:50:09 Entering isInCaptivePortal
+2025-09-10T19:50:09 CaptivePortal is disabled : Return 0
+2025-09-10T19:50:09 Entering do_snmp_IpAccessTable
+2025-09-10T19:50:09 Exiting do_snmp_IpAccessTable
+2025-09-10T19:50:09 Entering prepare_multinet_filter_input
+2025-09-10T19:50:09 Exiting prepare_multinet_filter_input
+2025-09-10T19:50:09 Entering prepare_ipc_filter
+2025-09-10T19:50:09 Exiting prepare_ipc_filter
+2025-09-10T19:50:09 Entering prepare_multinet_filter_forward
+2025-09-10T19:50:09 Exiting prepare_multinet_filter_forward
+2025-09-10T19:50:09 Entering do_forwardPorts
+2025-09-10T19:50:09 Exiting do_forwardPorts
+2025-09-10T19:50:09 Exiting  prepare_subtables 
+2025-09-10T19:50:09 Entering add_qos_marking_statements
+2025-09-10T19:50:09 Exiting add_qos_marking_statements
+2025-09-10T19:50:09 Entering do_single_port_forwarding
+2025-09-10T19:50:09 Exiting do_single_port_forwarding
+2025-09-10T19:50:09 Entering do_port_range_forwarding
+2025-09-10T19:50:09 Exiting do_port_range_forwarding
+2025-09-10T19:50:09 Entering do_wellknown_ports_forwarding
+2025-09-10T19:50:09 Exiting do_wellknown_ports_forwarding
+2025-09-10T19:50:09 Entering do_ephemeral_port_forwarding
+2025-09-10T19:50:09 Exiting do_ephemeral_port_forwarding
+2025-09-10T19:50:09 Entering do_static_route_forwarding
+2025-09-10T19:50:09 Exiting do_static_route_forwarding
+2025-09-10T19:50:09 Inside do_ipv4_UIoverWAN_filter 
+2025-09-10T19:50:09 Entering do_nonat
+2025-09-10T19:50:09 Exiting do_nonat
+2025-09-10T19:50:09 Entering do_dmz
+2025-09-10T19:50:09 Entering do_nat_ephemeral
+2025-09-10T19:50:09 Exiting do_nat_ephemeral
+2025-09-10T19:50:09 Entering do_wan_nat_lan_clients
+2025-09-10T19:50:09 Exiting do_wan_nat_lan_clients
+2025-09-10T19:50:09 Entering do_lan2self_by_wanip
+2025-09-10T19:50:09 Exiting do_lan2self_by_wanip
+2025-09-10T19:50:09 Entering do_lan2self_attack
+2025-09-10T19:50:09 Exiting do_lan2self_attack
+2025-09-10T19:50:09 Entering lan_telnet_ssh
+2025-09-10T19:50:09 Exiting lan_telnet_ssh
+2025-09-10T19:50:09 Entering do_remote_access_control
+2025-09-10T19:50:09 Exiting do_remote_access_control
+2025-09-10T19:50:09 Entering do_lan2wan
+2025-09-10T19:50:09 Entering do_lan2wan_misc
+2025-09-10T19:50:09 Exiting do_lan2wan_misc
+2025-09-10T19:50:09 Entering do_lan2wan_disable
+2025-09-10T19:50:09 Exiting do_lan2wan_disable
+2025-09-10T19:50:09 Entering do_parental_control
+2025-09-10T19:50:09 Entering do_parcon_mgmt_device
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_device
+2025-09-10T19:50:09 Entering do_parcon_mgmt_site_keywd
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_site_keywd
+2025-09-10T19:50:09 Entering do_parcon_mgmt_service
+2025-09-10T19:50:09 Entering do_parental_control_allow_trusted
+2025-09-10T19:50:09 Exiting do_parental_control_allow_trusted
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_service
+2025-09-10T19:50:09 Exiting do_parental_control
+2025-09-10T19:50:09 ### XDNS - Disabled. X_RDKCENTRAL-COM_XDNS not found. ### 
+2025-09-10T19:50:09 Entering do_prepare_port_range_triggers
+2025-09-10T19:50:09 Exiting do_prepare_port_range_triggers
+2025-09-10T19:50:09 Exiting do_lan2wan
+2025-09-10T19:50:09 Entering do_wan2lan
+2025-09-10T19:50:09 Entering do_wan2lan_disabled
+2025-09-10T19:50:09 Exiting do_wan2lan_disabled
+2025-09-10T19:50:09 Entering do_wan2lan_misc
+2025-09-10T19:50:09 Entering add_usgv2_wan2lan_general_rules
+2025-09-10T19:50:09 Exiting add_usgv2_wan2lan_general_rules
+2025-09-10T19:50:09 Exiting do_wan2lan_misc
+2025-09-10T19:50:09 Entering do_wan2lan_accept
+2025-09-10T19:50:09 Exiting do_wan2lan_accept
+2025-09-10T19:50:09 Exiting do_wan2lan
+2025-09-10T19:50:09 Entering do_filter_table_general_rules
+2025-09-10T19:50:09 Exiting do_filter_table_general_rules
+2025-09-10T19:50:09 Entering prepare_ethernetbhaul_greclamp status:
+2025-09-10T19:50:09 prepare_ethernetbhaul_greclamp skip clamping mss since gre not present
+2025-09-10T19:50:09 Exiting prepare_ethernetbhaul_greclamp
+2025-09-10T19:50:09 Entering prepare_multinet_mangle
+2025-09-10T19:50:09 Exiting prepare_multinet_mangle
+2025-09-10T19:50:09 Entering prepare_rabid_rules_for_mapt 
+2025-09-10T19:50:09 Exiting prepare_rabid_rules_for_mapt 
+2025-09-10T19:50:09 Exiting prepare_enabled_ipv4_firewall 
+2025-09-10T19:50:09 Exiting prepare_ipv4_firewall 
+2025-09-10T19:50:09 Inside prepare_ipv6_firewall 
+2025-09-10T19:50:09 Entering  prepare_subtables_ipv6 
+2025-09-10T19:50:09 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:09 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:09 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:09 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:09 Entering prepare_multinet_prerouting_raw_ipv6
+2025-09-10T19:50:09 Exiting prepare_multinet_prerouting_raw_ipv6
+2025-09-10T19:50:09 Entering do_lan2wan_helpers_ipv6
+2025-09-10T19:50:09 Exiting do_lan2wan_helpers_ipv6
+2025-09-10T19:50:09 Exiting  prepare_subtables 
+2025-09-10T19:50:09 Inside do_ipv6_sn_filter 
+2025-09-10T19:50:09 Exiting do_ipv6_sn_filter 
+2025-09-10T19:50:09 Exiting do_ipv6_nat_table 
+2025-09-10T19:50:09 Inside do_ipv6_filter_table 
+2025-09-10T19:50:09 Entering do_OpenVideoAnalyticsPort
+2025-09-10T19:50:09 Exiting do_OpenVideoAnalyticsPort
+2025-09-10T19:50:09 Entering do_webui_rate_limit
+2025-09-10T19:50:09 Exiting do_webui_rate_limit
+2025-09-10T19:50:09 Entering do_openPorts
+2025-09-10T19:50:09 Exiting do_openPorts
+2025-09-10T19:50:09 Entering lan_telnet_ssh
+2025-09-10T19:50:09 Exiting lan_telnet_ssh
+2025-09-10T19:50:09 Inside getIpv6Interfaces 
+2025-09-10T19:50:09 Entering do_lan2self_by_wanip6
+2025-09-10T19:50:09 Exiting do_lan2self_by_wanip6
+2025-09-10T19:50:09 Entering do_remote_access_control
+2025-09-10T19:50:09 Exiting do_remote_access_control
+2025-09-10T19:50:09 Entering do_ssh_IpAccessTable
+2025-09-10T19:50:09 Exiting do_ssh_IpAccessTable
+2025-09-10T19:50:09 Entering do_snmp_IpAccessTable
+2025-09-10T19:50:09 Exiting do_snmp_IpAccessTable
+2025-09-10T19:50:09 Entering do_forwardPorts
+2025-09-10T19:50:09 Exiting do_forwardPorts
+2025-09-10T19:50:09 Entering do_single_port_forwarding
+2025-09-10T19:50:09 Exiting do_single_port_forwarding
+2025-09-10T19:50:09 Entering do_port_range_forwarding
+2025-09-10T19:50:09 Exiting do_port_range_forwarding
+2025-09-10T19:50:09 Exiting prepare_ipv6_firewall 
+2025-09-10T19:50:09 Entering prepare_rabid_rules 
+2025-09-10T19:50:09 Exiting prepare_rabid_rules 
+2025-09-10T19:50:09 Entering do_parental_control
+2025-09-10T19:50:09 Entering do_parcon_mgmt_device
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_device
+2025-09-10T19:50:09 Entering do_parcon_mgmt_site_keywd
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_site_keywd
+2025-09-10T19:50:09 Entering do_parcon_mgmt_service
+2025-09-10T19:50:09 Entering do_parental_control_allow_trusted
+2025-09-10T19:50:09 Exiting do_parental_control_allow_trusted
+2025-09-10T19:50:09 Exiting do_parcon_mgmt_service
+2025-09-10T19:50:09 Exiting do_parental_control
+2025-09-10T19:50:09 Block IPv6 multicast to be forwarded for FHCD topology discovery
+2025-09-10T19:50:09 ### XDNS - Disabled. X_RDKCENTRAL-COM_XDNS not found. ### 
+2025-09-10T19:50:09 Exiting prepare_ipv6_firewall 
+2025-09-10T19:50:09 Flushing Conntrack sessions
+2025-09-10T19:50:09 started firewall service
+2025-09-10T19:50:09 Exiting firewall service_start()
+2025-09-10T19:50:09 Inside firewall service_close()
+2025-09-10T19:50:09 firewall closing sysevent_fd 19, token 98806
+2025-09-10T19:50:09 firewall closing dbus connection
+2025-09-10T19:50:09 exiting firewall service_close()
+2025-09-10T19:50:10 ENTERED FIREWALL, argc = 4 
+2025-09-10T19:50:10 Inside service_ev_t get_service_event
+2025-09-10T19:50:10  Process 4101267 is waiting for lock
+2025-09-10T19:50:10  Process 4101267 acquired the lock
+2025-09-10T19:50:10 Inside firewall service_init()
+2025-09-10T19:50:10 firewall service initializing
+2025-09-10T19:50:10 Inside get_options
+2025-09-10T19:50:10 Exiting get_options
+2025-09-10T19:50:10 firewall opening sysevent_fd 19, token 98838
+2025-09-10T19:50:10 Entering prepare_globals_from_configuration
+2025-09-10T19:50:10 Exiting prepare_globals_from_configuration
+2025-09-10T19:50:10 Entering firewall_lib_init
+2025-09-10T19:50:10 Exiting firewall_lib_init
+2025-09-10T19:50:10 Exiting firewall service_init()
+2025-09-10T19:50:10 Entering update_rabid_features_status 
+2025-09-10T19:50:10 Exiting update_rabid_features_status 
+2025-09-10T19:50:10 Inside Firewall service_restart () 
+2025-09-10T19:50:10 Inside firewall service_start()
+2025-09-10T19:50:10 starting firewall service
+2025-09-10T19:50:10 Inside prepare_ipv4_firewall 
+2025-09-10T19:50:10 Entering prepare_enabled_ipv4_firewall 
+2025-09-10T19:50:10 Entering prepare_subtables 
+2025-09-10T19:50:10 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Entering prepare_multinet_prerouting_raw
+2025-09-10T19:50:10 Entering isMultiLANL3Instance
+2025-09-10T19:50:10 Getting dmsb.l3net.4.EthLink value from psm
+2025-09-10T19:50:10 value is 1
+2025-09-10T19:50:10 Getting dmsb.EthLink.1.l2net value from psm
+2025-09-10T19:50:10 value is 1
+2025-09-10T19:50:10 Entering isMultiLANL2Instance
+2025-09-10T19:50:10 Getting dmsb.l2net.1.Alias value from psm
+2025-09-10T19:50:10 value is Primary Bridge
+2025-09-10T19:50:10 Entering isMultiLANL3Instance
+2025-09-10T19:50:10 Getting dmsb.l3net.5.EthLink value from psm
+2025-09-10T19:50:10 value is 2
+2025-09-10T19:50:10 Getting dmsb.EthLink.2.l2net value from psm
+2025-09-10T19:50:10 value is 2
+2025-09-10T19:50:10 Entering isMultiLANL2Instance
+2025-09-10T19:50:10 Getting dmsb.l2net.2.Alias value from psm
+2025-09-10T19:50:10 value is Home Security network
+2025-09-10T19:50:10 Exiting prepare_multinet_prerouting_raw
+2025-09-10T19:50:10 Entering do_lan2wan_helpers
+2025-09-10T19:50:10 Enabling PPTP passthrough helper
+2025-09-10T19:50:10 Enabling IRC passthrough helper
+2025-09-10T19:50:10 Exiting do_lan2wan_helpers
+2025-09-10T19:50:10 Entering prepare_rabid_rules 
+2025-09-10T19:50:10 Exiting prepare_rabid_rules 
+2025-09-10T19:50:10 Entering do_openPorts
+2025-09-10T19:50:10 Exiting do_openPorts
+2025-09-10T19:50:10 Entering do_OpenVideoAnalyticsPort
+2025-09-10T19:50:10 Exiting do_OpenVideoAnalyticsPort
+2025-09-10T19:50:10 Entering do_webui_rate_limit
+2025-09-10T19:50:10 Exiting do_webui_rate_limit
+2025-09-10T19:50:10 Entering filterPortMap
+2025-09-10T19:50:10 Exiting filterPortMap
+2025-09-10T19:50:10 Entering isInCaptivePortal
+2025-09-10T19:50:10 CaptivePortal is disabled : Return 0
+2025-09-10T19:50:10 Entering do_snmp_IpAccessTable
+2025-09-10T19:50:10 Exiting do_snmp_IpAccessTable
+2025-09-10T19:50:10 Entering prepare_multinet_filter_input
+2025-09-10T19:50:10 Exiting prepare_multinet_filter_input
+2025-09-10T19:50:10 Entering prepare_ipc_filter
+2025-09-10T19:50:10 Exiting prepare_ipc_filter
+2025-09-10T19:50:10 Entering prepare_multinet_filter_forward
+2025-09-10T19:50:10 Exiting prepare_multinet_filter_forward
+2025-09-10T19:50:10 Entering do_forwardPorts
+2025-09-10T19:50:10 Exiting do_forwardPorts
+2025-09-10T19:50:10 Exiting  prepare_subtables 
+2025-09-10T19:50:10 Entering add_qos_marking_statements
+2025-09-10T19:50:10 Exiting add_qos_marking_statements
+2025-09-10T19:50:10 Entering do_single_port_forwarding
+2025-09-10T19:50:10 Exiting do_single_port_forwarding
+2025-09-10T19:50:10 Entering do_port_range_forwarding
+2025-09-10T19:50:10 Exiting do_port_range_forwarding
+2025-09-10T19:50:10 Entering do_wellknown_ports_forwarding
+2025-09-10T19:50:10 Exiting do_wellknown_ports_forwarding
+2025-09-10T19:50:10 Entering do_ephemeral_port_forwarding
+2025-09-10T19:50:10 Exiting do_ephemeral_port_forwarding
+2025-09-10T19:50:10 Entering do_static_route_forwarding
+2025-09-10T19:50:10 Exiting do_static_route_forwarding
+2025-09-10T19:50:10 Inside do_ipv4_UIoverWAN_filter 
+2025-09-10T19:50:10 Entering do_nonat
+2025-09-10T19:50:10 Exiting do_nonat
+2025-09-10T19:50:10 Entering do_dmz
+2025-09-10T19:50:10 Entering do_nat_ephemeral
+2025-09-10T19:50:10 Exiting do_nat_ephemeral
+2025-09-10T19:50:10 Entering do_wan_nat_lan_clients
+2025-09-10T19:50:10 Exiting do_wan_nat_lan_clients
+2025-09-10T19:50:10 Entering do_lan2self_by_wanip
+2025-09-10T19:50:10 Exiting do_lan2self_by_wanip
+2025-09-10T19:50:10 Entering do_lan2self_attack
+2025-09-10T19:50:10 Exiting do_lan2self_attack
+2025-09-10T19:50:10 Entering lan_telnet_ssh
+2025-09-10T19:50:10 Exiting lan_telnet_ssh
+2025-09-10T19:50:10 Entering do_remote_access_control
+2025-09-10T19:50:10 Exiting do_remote_access_control
+2025-09-10T19:50:10 Entering do_lan2wan
+2025-09-10T19:50:10 Entering do_lan2wan_misc
+2025-09-10T19:50:10 Exiting do_lan2wan_misc
+2025-09-10T19:50:10 Entering do_lan2wan_disable
+2025-09-10T19:50:10 Exiting do_lan2wan_disable
+2025-09-10T19:50:10 Entering do_parental_control
+2025-09-10T19:50:10 Entering do_parcon_mgmt_device
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_device
+2025-09-10T19:50:10 Entering do_parcon_mgmt_site_keywd
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_site_keywd
+2025-09-10T19:50:10 Entering do_parcon_mgmt_service
+2025-09-10T19:50:10 Entering do_parental_control_allow_trusted
+2025-09-10T19:50:10 Exiting do_parental_control_allow_trusted
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_service
+2025-09-10T19:50:10 Exiting do_parental_control
+2025-09-10T19:50:10 ### XDNS - Disabled. X_RDKCENTRAL-COM_XDNS not found. ### 
+2025-09-10T19:50:10 Entering do_prepare_port_range_triggers
+2025-09-10T19:50:10 Exiting do_prepare_port_range_triggers
+2025-09-10T19:50:10 Exiting do_lan2wan
+2025-09-10T19:50:10 Entering do_wan2lan
+2025-09-10T19:50:10 Entering do_wan2lan_disabled
+2025-09-10T19:50:10 Exiting do_wan2lan_disabled
+2025-09-10T19:50:10 Entering do_wan2lan_misc
+2025-09-10T19:50:10 Entering add_usgv2_wan2lan_general_rules
+2025-09-10T19:50:10 Exiting add_usgv2_wan2lan_general_rules
+2025-09-10T19:50:10 Exiting do_wan2lan_misc
+2025-09-10T19:50:10 Entering do_wan2lan_accept
+2025-09-10T19:50:10 Exiting do_wan2lan_accept
+2025-09-10T19:50:10 Exiting do_wan2lan
+2025-09-10T19:50:10 Entering do_filter_table_general_rules
+2025-09-10T19:50:10 Exiting do_filter_table_general_rules
+2025-09-10T19:50:10 Entering prepare_ethernetbhaul_greclamp status:
+2025-09-10T19:50:10 prepare_ethernetbhaul_greclamp skip clamping mss since gre not present
+2025-09-10T19:50:10 Exiting prepare_ethernetbhaul_greclamp
+2025-09-10T19:50:10 Entering prepare_multinet_mangle
+2025-09-10T19:50:10 Exiting prepare_multinet_mangle
+2025-09-10T19:50:10 Entering prepare_rabid_rules_for_mapt 
+2025-09-10T19:50:10 Exiting prepare_rabid_rules_for_mapt 
+2025-09-10T19:50:10 Exiting prepare_enabled_ipv4_firewall 
+2025-09-10T19:50:10 Exiting prepare_ipv4_firewall 
+2025-09-10T19:50:10 Inside prepare_ipv6_firewall 
+2025-09-10T19:50:10 Entering  prepare_subtables_ipv6 
+2025-09-10T19:50:10 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Entering AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Exinting AutoConntrackHelperDisabled
+2025-09-10T19:50:10 Entering prepare_multinet_prerouting_raw_ipv6
+2025-09-10T19:50:10 Exiting prepare_multinet_prerouting_raw_ipv6
+2025-09-10T19:50:10 Entering do_lan2wan_helpers_ipv6
+2025-09-10T19:50:10 Exiting do_lan2wan_helpers_ipv6
+2025-09-10T19:50:10 Exiting  prepare_subtables 
+2025-09-10T19:50:10 Inside do_ipv6_sn_filter 
+2025-09-10T19:50:10 Exiting do_ipv6_sn_filter 
+2025-09-10T19:50:10 Exiting do_ipv6_nat_table 
+2025-09-10T19:50:10 Inside do_ipv6_filter_table 
+2025-09-10T19:50:10 Entering do_OpenVideoAnalyticsPort
+2025-09-10T19:50:10 Exiting do_OpenVideoAnalyticsPort
+2025-09-10T19:50:10 Entering do_webui_rate_limit
+2025-09-10T19:50:10 Exiting do_webui_rate_limit
+2025-09-10T19:50:10 Entering do_openPorts
+2025-09-10T19:50:10 Exiting do_openPorts
+2025-09-10T19:50:10 Entering lan_telnet_ssh
+2025-09-10T19:50:10 Exiting lan_telnet_ssh
+2025-09-10T19:50:10 Inside getIpv6Interfaces 
+2025-09-10T19:50:10 Entering do_lan2self_by_wanip6
+2025-09-10T19:50:10 Exiting do_lan2self_by_wanip6
+2025-09-10T19:50:10 Entering do_remote_access_control
+2025-09-10T19:50:10 Exiting do_remote_access_control
+2025-09-10T19:50:10 Entering do_ssh_IpAccessTable
+2025-09-10T19:50:10 Exiting do_ssh_IpAccessTable
+2025-09-10T19:50:10 Entering do_snmp_IpAccessTable
+2025-09-10T19:50:10 Exiting do_snmp_IpAccessTable
+2025-09-10T19:50:10 Entering do_forwardPorts
+2025-09-10T19:50:10 Exiting do_forwardPorts
+2025-09-10T19:50:10 Entering do_single_port_forwarding
+2025-09-10T19:50:10 Exiting do_single_port_forwarding
+2025-09-10T19:50:10 Entering do_port_range_forwarding
+2025-09-10T19:50:10 Exiting do_port_range_forwarding
+2025-09-10T19:50:10 Exiting prepare_ipv6_firewall 
+2025-09-10T19:50:10 Entering prepare_rabid_rules 
+2025-09-10T19:50:10 Exiting prepare_rabid_rules 
+2025-09-10T19:50:10 Entering do_parental_control
+2025-09-10T19:50:10 Entering do_parcon_mgmt_device
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_device
+2025-09-10T19:50:10 Entering do_parcon_mgmt_site_keywd
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_site_keywd
+2025-09-10T19:50:10 Entering do_parcon_mgmt_service
+2025-09-10T19:50:10 Entering do_parental_control_allow_trusted
+2025-09-10T19:50:10 Exiting do_parental_control_allow_trusted
+2025-09-10T19:50:10 Exiting do_parcon_mgmt_service
+2025-09-10T19:50:10 Exiting do_parental_control
+2025-09-10T19:50:10 Block IPv6 multicast to be forwarded for FHCD topology discovery
+2025-09-10T19:50:10 ### XDNS - Disabled. X_RDKCENTRAL-COM_XDNS not found. ### 
+2025-09-10T19:50:10 Exiting prepare_ipv6_firewall 
+2025-09-10T19:50:10 Flushing Conntrack sessions
+2025-09-10T19:50:10 started firewall service
+2025-09-10T19:50:10 Exiting firewall service_start()
+2025-09-10T19:50:10 Inside firewall service_close()
+2025-09-10T19:50:10 firewall closing sysevent_fd 19, token 98838
+2025-09-10T19:50:10 firewall closing dbus connection
+2025-09-10T19:50:10 exiting firewall service_close()
+

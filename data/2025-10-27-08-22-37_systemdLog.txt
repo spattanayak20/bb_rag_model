@@ -1,0 +1,15 @@
+2025-09-10T19:48:51 telekom: ubusd.service: Succeeded.
+2025-09-10T19:49:01 telekom: ubusd.service: Succeeded.
+2025-09-10T19:49:31 telekom: ubusd.service: Succeeded.
+2025-09-10T19:49:41 telekom: ubusd.service: Succeeded.
+2025-09-10T19:50:02 telekom: ubusd.service: Succeeded.
+2025-09-10T19:50:06 telekom: syslog-ng_wan_monitor.service: Succeeded.
+2025-10-27T08:21:28 telekom: logrotate.service: Succeeded.
+2025-10-27T08:22:01 telekom: ubusd.service: Succeeded.
+2025-10-27T08:22:03 telekom: Stopped Ccsp Cujo Agent service.
+2025-10-27T08:22:03 telekom: Starting Ccsp Cujo Agent service...
+2025-10-27T08:22:05 telekom: Started parodus service.
+2025-10-27T08:22:08 telekom: EnrolmentAgent.service: Succeeded.
+2025-10-27T08:22:09 telekom: Started Ccsp Cujo Agent service.
+2025-10-27T08:22:12 telekom: ubusd.service: Succeeded.
+

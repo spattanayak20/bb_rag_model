@@ -1,0 +1,1002 @@
+[
+  {
+    "MAC": "8C:AE:E7:8E:E4:97",
+    "Serial_Number": "SN100001",
+    "Firmware_Version": "004.011.120",
+    "Timestamp": "2025-09-18T11:32:48",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "CD:07:4E:C0:FF:BB",
+    "Serial_Number": "SN100002",
+    "Firmware_Version": "004.011.082",
+    "Timestamp": "2025-09-16T14:53:15",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.082 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "E9:96:0D:F2:19:6B",
+    "Serial_Number": "SN100003",
+    "Firmware_Version": "004.011.085",
+    "Timestamp": "2025-09-11T20:18:26",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "89:9B:C6:F0:38:0D",
+    "Serial_Number": "SN100004",
+    "Firmware_Version": "004.011.095",
+    "Timestamp": "2025-09-21T19:29:07",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.095 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "85:57:25:2F:B4:C7",
+    "Serial_Number": "SN100005",
+    "Firmware_Version": "004.011.053",
+    "Timestamp": "2025-09-20T13:56:39",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "9C:6F:14:0F:94:DB",
+    "Serial_Number": "SN100006",
+    "Firmware_Version": "004.011.036",
+    "Timestamp": "2025-09-20T17:43:35",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "3C:3B:DB:FC:3F:2A",
+    "Serial_Number": "SN100007",
+    "Firmware_Version": "004.011.013",
+    "Timestamp": "2025-09-11T12:52:52",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "9E:C3:F2:BF:2A:54",
+    "Serial_Number": "SN100008",
+    "Firmware_Version": "004.011.117",
+    "Timestamp": "2025-09-19T06:03:28",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "6D:59:96:53:73:06",
+    "Serial_Number": "SN100009",
+    "Firmware_Version": "004.011.020",
+    "Timestamp": "2025-09-28T21:05:54",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "3E:5C:C8:B7:FC:AC",
+    "Serial_Number": "SN100010",
+    "Firmware_Version": "004.011.036",
+    "Timestamp": "2025-09-29T07:01:13",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "29:15:B9:6F:54:08",
+    "Serial_Number": "SN100011",
+    "Firmware_Version": "004.011.101",
+    "Timestamp": "2025-09-12T09:27:00",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "C5:37:F3:30:0C:DC",
+    "Serial_Number": "SN100012",
+    "Firmware_Version": "004.011.083",
+    "Timestamp": "2025-09-20T10:13:54",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "50:C8:E8:99:5B:EA",
+    "Serial_Number": "SN100013",
+    "Firmware_Version": "004.011.035",
+    "Timestamp": "2025-09-19T02:30:09",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.035 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "B9:FE:EE:EE:AD:BE",
+    "Serial_Number": "SN100014",
+    "Firmware_Version": "004.011.108",
+    "Timestamp": "2025-09-12T12:14:26",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "31:31:D6:8C:16:B7",
+    "Serial_Number": "SN100015",
+    "Firmware_Version": "004.011.061",
+    "Timestamp": "2025-09-19T05:37:58",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "33:CC:F3:DF:E7:13",
+    "Serial_Number": "SN100016",
+    "Firmware_Version": "004.011.097",
+    "Timestamp": "2025-09-21T20:01:10",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "54:99:B5:BF:73:B0",
+    "Serial_Number": "SN100017",
+    "Firmware_Version": "004.011.021",
+    "Timestamp": "2025-09-18T02:22:31",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "01:FE:DB:3D:D3:B8",
+    "Serial_Number": "SN100018",
+    "Firmware_Version": "004.011.079",
+    "Timestamp": "2025-09-15T19:15:22",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "CF:D5:AA:50:8E:3E",
+    "Serial_Number": "SN100019",
+    "Firmware_Version": "004.011.061",
+    "Timestamp": "2025-09-12T12:05:24",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.061 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "78:9B:50:42:52:83",
+    "Serial_Number": "SN100020",
+    "Firmware_Version": "004.011.015",
+    "Timestamp": "2025-09-28T15:29:08",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "FC:00:95:CB:59:EF",
+    "Serial_Number": "SN100021",
+    "Firmware_Version": "004.011.015",
+    "Timestamp": "2025-09-30T05:15:21",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "CD:22:2B:CB:60:98",
+    "Serial_Number": "SN100022",
+    "Firmware_Version": "004.011.030",
+    "Timestamp": "2025-09-23T06:14:14",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "74:95:5A:1C:7C:92",
+    "Serial_Number": "SN100023",
+    "Firmware_Version": "004.011.109",
+    "Timestamp": "2025-09-22T11:27:27",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "FA:20:36:4F:85:84",
+    "Serial_Number": "SN100024",
+    "Firmware_Version": "004.011.004",
+    "Timestamp": "2025-09-25T01:49:52",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "EE:AE:F6:C2:96:C2",
+    "Serial_Number": "SN100025",
+    "Firmware_Version": "004.011.012",
+    "Timestamp": "2025-09-29T13:01:23",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.012 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "DE:E5:1D:65:00:57",
+    "Serial_Number": "SN100026",
+    "Firmware_Version": "004.011.024",
+    "Timestamp": "2025-09-30T10:04:06",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "09:B0:AC:EF:58:C4",
+    "Serial_Number": "SN100027",
+    "Firmware_Version": "004.011.027",
+    "Timestamp": "2025-09-22T22:21:06",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.027 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "B3:F6:9A:13:19:DE",
+    "Serial_Number": "SN100028",
+    "Firmware_Version": "004.011.059",
+    "Timestamp": "2025-09-19T16:00:27",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "3F:F8:5F:DA:02:9B",
+    "Serial_Number": "SN100029",
+    "Firmware_Version": "004.011.029",
+    "Timestamp": "2025-09-24T11:32:50",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "90:96:D3:06:E5:08",
+    "Serial_Number": "SN100030",
+    "Firmware_Version": "004.011.020",
+    "Timestamp": "2025-09-30T08:29:25",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.020 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "D2:94:98:8D:2A:EF",
+    "Serial_Number": "SN100031",
+    "Firmware_Version": "004.011.071",
+    "Timestamp": "2025-09-12T10:01:03",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.071 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "1F:B3:B0:70:90:80",
+    "Serial_Number": "SN100032",
+    "Firmware_Version": "004.011.075",
+    "Timestamp": "2025-09-10T07:53:08",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "E3:ED:9A:6F:00:44",
+    "Serial_Number": "SN100033",
+    "Firmware_Version": "004.011.112",
+    "Timestamp": "2025-09-22T03:22:15",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "9E:B3:A0:BC:27:6F",
+    "Serial_Number": "SN100034",
+    "Firmware_Version": "004.011.027",
+    "Timestamp": "2025-09-24T02:15:44",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.027 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "65:04:CD:15:43:C1",
+    "Serial_Number": "SN100035",
+    "Firmware_Version": "004.011.035",
+    "Timestamp": "2025-09-21T19:15:43",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "48:A8:8C:D9:57:24",
+    "Serial_Number": "SN100036",
+    "Firmware_Version": "004.011.005",
+    "Timestamp": "2025-09-21T10:12:37",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "C9:86:B6:9C:6D:CD",
+    "Serial_Number": "SN100037",
+    "Firmware_Version": "004.011.092",
+    "Timestamp": "2025-09-15T09:26:01",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "5C:93:29:82:2A:61",
+    "Serial_Number": "SN100038",
+    "Firmware_Version": "004.011.016",
+    "Timestamp": "2025-09-13T04:50:54",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "ED:39:35:F2:9C:11",
+    "Serial_Number": "SN100039",
+    "Firmware_Version": "004.011.045",
+    "Timestamp": "2025-09-19T13:47:51",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.045 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "66:C6:0F:47:09:68",
+    "Serial_Number": "SN100040",
+    "Firmware_Version": "004.011.060",
+    "Timestamp": "2025-09-18T04:52:36",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "9C:BC:5F:B8:38:31",
+    "Serial_Number": "SN100041",
+    "Firmware_Version": "004.011.016",
+    "Timestamp": "2025-09-22T16:11:18",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "DA:1B:86:DB:A2:14",
+    "Serial_Number": "SN100042",
+    "Firmware_Version": "004.011.024",
+    "Timestamp": "2025-09-24T10:28:46",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "49:DA:48:ED:9A:CA",
+    "Serial_Number": "SN100043",
+    "Firmware_Version": "004.011.085",
+    "Timestamp": "2025-09-26T07:15:33",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "66:FD:A3:9A:45:C4",
+    "Serial_Number": "SN100044",
+    "Firmware_Version": "004.011.028",
+    "Timestamp": "2025-09-26T13:14:29",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "27:69:5A:9C:D3:D0",
+    "Serial_Number": "SN100045",
+    "Firmware_Version": "004.011.034",
+    "Timestamp": "2025-09-29T03:45:41",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "68:30:B6:1F:C7:1F",
+    "Serial_Number": "SN100046",
+    "Firmware_Version": "004.011.062",
+    "Timestamp": "2025-09-18T20:30:52",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "73:86:13:9A:CD:6F",
+    "Serial_Number": "SN100047",
+    "Firmware_Version": "004.011.075",
+    "Timestamp": "2025-09-18T18:16:52",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "97:E7:DF:75:76:49",
+    "Serial_Number": "SN100048",
+    "Firmware_Version": "004.011.102",
+    "Timestamp": "2025-09-17T19:06:41",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "75:1F:51:86:8D:FB",
+    "Serial_Number": "SN100049",
+    "Firmware_Version": "004.011.062",
+    "Timestamp": "2025-09-21T03:02:39",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync not successful, retry scheduled.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "18:15:5F:12:92:AC",
+    "Serial_Number": "SN100050",
+    "Firmware_Version": "004.011.113",
+    "Timestamp": "2025-09-23T22:03:32",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "AB:1A:E8:B1:5C:D2",
+    "Serial_Number": "SN100051",
+    "Firmware_Version": "004.011.095",
+    "Timestamp": "2025-09-26T11:00:01",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "76:13:95:B4:2F:B9",
+    "Serial_Number": "SN100052",
+    "Firmware_Version": "004.011.034",
+    "Timestamp": "2025-09-26T16:44:06",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "B6:D6:14:D0:EC:DA",
+    "Serial_Number": "SN100053",
+    "Firmware_Version": "004.011.058",
+    "Timestamp": "2025-09-16T09:29:01",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "0C:93:29:A6:D6:F1",
+    "Serial_Number": "SN100054",
+    "Firmware_Version": "004.011.021",
+    "Timestamp": "2025-09-21T09:57:12",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "6A:3B:AC:36:35:6D",
+    "Serial_Number": "SN100055",
+    "Firmware_Version": "004.011.049",
+    "Timestamp": "2025-09-24T22:26:23",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.049 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "AF:20:39:40:71:1D",
+    "Serial_Number": "SN100056",
+    "Firmware_Version": "004.011.036",
+    "Timestamp": "2025-09-23T07:05:17",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "3F:B3:3A:1B:78:C7",
+    "Serial_Number": "SN100057",
+    "Firmware_Version": "004.011.053",
+    "Timestamp": "2025-09-15T04:53:04",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "E3:71:1F:DA:69:6B",
+    "Serial_Number": "SN100058",
+    "Firmware_Version": "004.011.112",
+    "Timestamp": "2025-09-12T22:32:13",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "F3:DF:AF:CC:E4:63",
+    "Serial_Number": "SN100059",
+    "Firmware_Version": "004.011.098",
+    "Timestamp": "2025-09-18T17:38:28",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "69:BC:0C:6B:CE:F1",
+    "Serial_Number": "SN100060",
+    "Firmware_Version": "004.011.105",
+    "Timestamp": "2025-09-24T18:05:24",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "D2:69:AB:04:12:5A",
+    "Serial_Number": "SN100061",
+    "Firmware_Version": "004.011.058",
+    "Timestamp": "2025-09-23T08:16:58",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "FC:74:57:3D:C0:86",
+    "Serial_Number": "SN100062",
+    "Firmware_Version": "004.011.050",
+    "Timestamp": "2025-09-11T00:44:02",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "18:AD:8B:AD:6C:9A",
+    "Serial_Number": "SN100063",
+    "Firmware_Version": "004.011.035",
+    "Timestamp": "2025-09-19T23:10:38",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "B7:C4:2A:FA:CA:51",
+    "Serial_Number": "SN100064",
+    "Firmware_Version": "004.011.077",
+    "Timestamp": "2025-09-16T01:35:27",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.077 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "FB:4A:37:B5:50:47",
+    "Serial_Number": "SN100065",
+    "Firmware_Version": "004.011.009",
+    "Timestamp": "2025-09-28T02:08:26",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync failed, system time not updated.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "D4:80:E4:A1:A0:5F",
+    "Serial_Number": "SN100066",
+    "Firmware_Version": "004.011.018",
+    "Timestamp": "2025-09-22T15:32:56",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "B2:54:5F:97:B0:CD",
+    "Serial_Number": "SN100067",
+    "Firmware_Version": "004.011.013",
+    "Timestamp": "2025-09-10T00:11:00",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "61:78:A0:13:63:AE",
+    "Serial_Number": "SN100068",
+    "Firmware_Version": "004.011.036",
+    "Timestamp": "2025-09-21T02:05:42",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync failed, system time not updated.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "85:AE:53:12:26:70",
+    "Serial_Number": "SN100069",
+    "Firmware_Version": "004.011.039",
+    "Timestamp": "2025-09-10T12:03:37",
+    "Log_type": "ntp_log",
+    "Log_text": "Device NTP sync completed successfully.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "1E:66:0E:13:D3:FE",
+    "Serial_Number": "SN100070",
+    "Firmware_Version": "004.011.070",
+    "Timestamp": "2025-09-26T20:49:42",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "82:A9:D4:AF:62:63",
+    "Serial_Number": "SN100071",
+    "Firmware_Version": "004.011.099",
+    "Timestamp": "2025-09-29T14:00:43",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "E4:96:E1:11:50:96",
+    "Serial_Number": "SN100072",
+    "Firmware_Version": "004.011.025",
+    "Timestamp": "2025-09-20T00:46:25",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.025 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "43:EB:AF:AB:EB:D2",
+    "Serial_Number": "SN100073",
+    "Firmware_Version": "004.011.092",
+    "Timestamp": "2025-09-20T19:40:22",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync failed, system time not updated.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "D1:99:D3:6E:5D:2F",
+    "Serial_Number": "SN100074",
+    "Firmware_Version": "004.011.060",
+    "Timestamp": "2025-09-20T03:29:53",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.060 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "50:91:2B:C1:49:43",
+    "Serial_Number": "SN100075",
+    "Firmware_Version": "004.011.046",
+    "Timestamp": "2025-09-19T01:05:24",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.046 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "E0:C6:93:34:F8:FA",
+    "Serial_Number": "SN100076",
+    "Firmware_Version": "004.011.040",
+    "Timestamp": "2025-09-15T07:58:14",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "E0:EC:7A:E2:68:70",
+    "Serial_Number": "SN100077",
+    "Firmware_Version": "004.011.088",
+    "Timestamp": "2025-09-12T21:31:33",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.088 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "FF:32:E6:6E:6A:87",
+    "Serial_Number": "SN100078",
+    "Firmware_Version": "004.011.050",
+    "Timestamp": "2025-09-19T02:18:09",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.050 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "F8:9E:81:9C:52:9F",
+    "Serial_Number": "SN100079",
+    "Firmware_Version": "004.011.090",
+    "Timestamp": "2025-09-12T12:00:30",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "54:42:F6:69:0A:00",
+    "Serial_Number": "SN100080",
+    "Firmware_Version": "004.011.061",
+    "Timestamp": "2025-09-18T04:35:15",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.061 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "63:6A:B4:08:4E:CC",
+    "Serial_Number": "SN100081",
+    "Firmware_Version": "004.011.080",
+    "Timestamp": "2025-09-23T19:08:10",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.080 hasn't successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "67:F3:FC:4C:94:32",
+    "Serial_Number": "SN100082",
+    "Firmware_Version": "004.011.094",
+    "Timestamp": "2025-09-17T19:50:54",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "B2:AC:A5:55:CE:67",
+    "Serial_Number": "SN100083",
+    "Firmware_Version": "004.011.060",
+    "Timestamp": "2025-09-24T13:19:57",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "F5:83:C3:F1:AF:1D",
+    "Serial_Number": "SN100084",
+    "Firmware_Version": "004.011.092",
+    "Timestamp": "2025-09-14T13:01:46",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "91:13:17:E0:43:42",
+    "Serial_Number": "SN100085",
+    "Firmware_Version": "004.011.065",
+    "Timestamp": "2025-09-12T13:00:12",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "6C:98:D6:5C:CE:0C",
+    "Serial_Number": "SN100086",
+    "Firmware_Version": "004.011.055",
+    "Timestamp": "2025-09-23T13:35:50",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "EE:CA:4B:6F:19:F2",
+    "Serial_Number": "SN100087",
+    "Firmware_Version": "004.011.105",
+    "Timestamp": "2025-09-10T19:06:11",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "33:A5:4C:30:03:58",
+    "Serial_Number": "SN100088",
+    "Firmware_Version": "004.011.012",
+    "Timestamp": "2025-09-14T01:09:12",
+    "Log_type": "ntp_log",
+    "Log_text": "Device failed to sync NTP time.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "94:85:98:F9:37:5F",
+    "Serial_Number": "SN100089",
+    "Firmware_Version": "004.011.013",
+    "Timestamp": "2025-09-12T07:47:37",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.013 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "24:C3:CE:24:89:20",
+    "Serial_Number": "SN100090",
+    "Firmware_Version": "004.011.002",
+    "Timestamp": "2025-09-27T10:26:56",
+    "Log_type": "ntp_log",
+    "Log_text": "Unable to reach NTP server, sync failed.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "62:0D:0D:76:AA:6B",
+    "Serial_Number": "SN100091",
+    "Firmware_Version": "004.011.041",
+    "Timestamp": "2025-09-21T05:53:51",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.041 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "F2:23:90:75:43:4C",
+    "Serial_Number": "SN100092",
+    "Firmware_Version": "004.011.091",
+    "Timestamp": "2025-09-12T12:58:48",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "1E:B5:05:D5:33:DE",
+    "Serial_Number": "SN100093",
+    "Firmware_Version": "004.011.113",
+    "Timestamp": "2025-09-13T16:50:56",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "5E:26:5A:49:6B:BC",
+    "Serial_Number": "SN100094",
+    "Firmware_Version": "004.011.027",
+    "Timestamp": "2025-09-29T03:20:20",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "BD:77:47:C5:0A:6F",
+    "Serial_Number": "SN100095",
+    "Firmware_Version": "004.011.063",
+    "Timestamp": "2025-09-18T05:26:26",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync failed, system time not updated.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "1F:B1:B7:CB:54:32",
+    "Serial_Number": "SN100096",
+    "Firmware_Version": "004.011.067",
+    "Timestamp": "2025-09-13T06:47:35",
+    "Log_type": "ntp_log",
+    "Log_text": "System time synced via NTP.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "90:AD:2C:62:91:DF",
+    "Serial_Number": "SN100097",
+    "Firmware_Version": "004.011.028",
+    "Timestamp": "2025-09-26T19:51:59",
+    "Log_type": "ntp_log",
+    "Log_text": "The device with the firmware version 004.011.028 has successfully updated the IPv4 system time.",
+    "Component": "NTP",
+    "Level": "INFO"
+  },
+  {
+    "MAC": "EE:3E:C2:85:43:D7",
+    "Serial_Number": "SN100098",
+    "Firmware_Version": "004.011.032",
+    "Timestamp": "2025-09-20T08:29:00",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP sync failed, system time not updated.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "FC:AB:96:10:43:3D",
+    "Serial_Number": "SN100099",
+    "Firmware_Version": "004.011.046",
+    "Timestamp": "2025-09-24T00:36:35",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync failed, set ntp status as 0.",
+    "Component": "NTP",
+    "Level": "ERROR"
+  },
+  {
+    "MAC": "32:86:1A:E4:39:B7",
+    "Serial_Number": "SN100100",
+    "Firmware_Version": "004.011.066",
+    "Timestamp": "2025-09-25T17:42:39",
+    "Log_type": "ntp_log",
+    "Log_text": "NTP quick sync succeeded, set ntp status as 3.",
+    "Component": "NTP",
+    "Level": "INFO"
+  }
+]

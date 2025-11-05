@@ -1,0 +1,47 @@
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Successful in opening parodusStart_Log file:/rdklogs/logs/parodusStart-log.txt
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] startParodus is enabled
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PandMDB initiated successfully
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] cm_hal DB initiated successfully
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] modelName returned from hal:DT-HGW01A-ARC
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] serialNumber returned from hal:90100000000V412000301
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] firmwareVersion returned from hal:004.011.078
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Manufacturer Name is Arcadyan
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] lastRebootReason is factory-reset
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Modified lastRebootReason is factory-reset
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] BaseMacAddress is 54:B7:BD:50:39:3F
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] bootTime is 1761425383
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Fetch parodus url from device.properties file
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] seshat_url is not present in device.properties:
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] parodus_url formed is tcp://127.0.0.1:6666
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] seshat_url formed is 
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] build_type is dev
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] parodus_url returned is tcp://127.0.0.1:6666
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] seshat_url returned is 
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] build_type returned is dev
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PartnerID fetched is telekom-de-test
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PartnerID framed is *,telekom-de-test
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] Error opening file in read mode
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Setting default value to acquire-jwt
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] acquire-jwt is 1
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] Error: GetConfigFile Not Found
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] Failed to get client_cert_path
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Framing command for parodus
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] webpa_interface_label is Fixed
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] webpa interface  is erouter0
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] wan_ip_address is 100.67.100.131
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] parodus command formed is: /usr/bin/parodus --hw-model="DT-HGW01A-ARC" --hw-serial-number=90100000000V412000301 --hw-manufacturer="Arcadyan" --hw-last-reboot-reason=factory-reset --fw-name=004.011.078 --boot-time=1761425383 --hw-mac=54:B7:BD:50:39:3F --webpa-ping-time=180 --webpa-interface-used=erouter0 --webpa-url=https://petasos.telekom-de.preprod.rdk.rdkf.io --webpa-backoff-max=9 --parodus-local-url=tcp://127.0.0.1:6666 --partner-id=*,telekom-de-test --ssl-cert-path=/certs/ca-certs.pem --mtls-client-cert-path=/certs/client.crt --mtls-client-key-path=/certs/client.key --token-server-url=https://themis.telekom-de.preprod.rdk.rdkf.io/issue --process-auth-response=/usr/bin/parodusAuthResponse --migration-auth-code=500,421 --webpa-interface-label=Fixed --wan-ipv4-address=100.67.100.131 &
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Opening parodusCmd file for writing the content
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Added parodus cmd to file
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] com.cisco.spvtg.ccsp.psm.Health component health is green, continue
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] Error opening file in read mode
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info]  Returned json content is: (null)
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Error] Error in fetching data from webpa_cfg.json file
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] command : psmcli get -e 0X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_CMC 1X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_CID 2X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_SyncProtocolVersion
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PsmDb-> X_COMCAST-COM_CMC value is 0
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PsmDb-> X_COMCAST-COM_CID value is 0
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] PsmDb-> X_COMCAST-COM_SyncProtocolVersion value is 0
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] Sync for bbhm and syscfg is not required
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] DB sync is not required or failed to sync!!
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] command : psmcli get -e 0X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_CMC 1X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_CID 2X eRT.com.cisco.spvtg.ccsp.webpa.X_COMCAST-COM_SyncProtocolVersion
+2025-10-27T08:22:05 : [mod=PARODUS, lvl=Info] DB details are X_COMCAST-COM_CMC = 0 X_COMCAST-COM_CID = 0 X_COMCAST-COM_SyncProtocolVersion = 0
+

@@ -1,0 +1,39 @@
+Sep 10 19:49:51 telekom kernel[127876.804160]: 7992@WARN.CFG80211,rai0,DfsOutBandCacCountUpdate() 8155: OutBand(SynB) CAC complete and is available now.
+Sep 10 19:49:51 telekom kernel[127876.804558]: 7992@NOTICE.CFG80211,rai0,dfs_cac_op() 238: (caller:DfsOutBandCacCountUpdate+0x170/0x380 [mt_wifi]) CAC op:2 ch=36 bw=3 status:1
+Sep 10 19:49:51 telekom kernel[127876.804566]: 7992@NOTICE.CFG80211,rai0,DfsOutBandCacCountUpdate() 8168: OutBand(SynB) CAC complete and is available now.
+Sep 10 19:49:51 telekom kernel[127876.804599]: 7992@WARN.CFG80211,rai0,dfs_off_cac_end_update() 4111: zero-wait CAC end, ch_stat 3
+Sep 10 19:49:51 telekom kernel[127876.804615]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandSetChannel() 8599: [RDM] SynNum: 2, Channel: 132, Bw: 0
+Sep 10 19:49:51 telekom kernel[127876.804665]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandSetChannel() 8648: Dedicated Running: OutBand set Channel to 132
+Sep 10 19:49:51 telekom kernel[127876.804721]: 7992@NOTICE.CFG80211,rai0,DfsDedicatedOutBandRDDRunning() 7877: bw is 3
+Sep 10 19:49:51 telekom kernel[127876.804758]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7335: Channel priority is valid
+Sep 10 19:49:51 telekom kernel[127876.804765]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7349: Filter out channel by maximum priority(1), cnt(8) to new cnt(8)
+Sep 10 19:49:51 telekom kernel[127876.804772]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7382: DefSelectCh!!(64), 3
+Sep 10 19:49:51 telekom kernel[127876.804778]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7388: Randomly select a ch: 52 for bw: 3
+Sep 10 19:49:51 telekom kernel[127876.804784]: 7992@NOTICE.CFG80211,rai0,DfsDedicatedOutBandRDDRunning() 7877: bw is 3
+Sep 10 19:49:51 telekom kernel[127876.804812]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7335: Channel priority is valid
+Sep 10 19:49:51 telekom kernel[127876.804819]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7349: Filter out channel by maximum priority(1), cnt(8) to new cnt(8)
+Sep 10 19:49:51 telekom kernel[127876.804825]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7382: DefSelectCh!!(64), 3
+Sep 10 19:49:51 telekom kernel[127876.804831]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7388: Randomly select a ch: 56 for bw: 3
+Sep 10 19:49:51 telekom kernel[127876.804932]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandRDDStart() 7818: [RDM]: Dedicated CAC time: 65
+Sep 10 19:50:16 telekom kernel[127901.234949]: 7992@NOTICE.CFG,ra0,mtk_cfg80211_get_statistic() 9320: ifname: ra0
+Sep 10 19:50:16 telekom kernel[127901.234961]: 7992@NOTICE.CFG,ra0,mtk_cfg80211_reply_wapp_ap_metrics() 7831: get MTK_NL80211_VENDOR_ATTR_GET_AP_METRICS
+Sep 10 19:50:16 telekom kernel[127901.235934]: 7992@NOTICE.CFG,rai0,mtk_cfg80211_get_statistic() 9320: ifname: rai0
+Sep 10 19:50:16 telekom kernel[127901.235948]: 7992@NOTICE.CFG,rai0,mtk_cfg80211_reply_wapp_ap_metrics() 7831: get MTK_NL80211_VENDOR_ATTR_GET_AP_METRICS
+Oct 27 08:22:14 telekom kernel[127950.503520]: 7992@WARN.CFG80211,rai0,DfsOutBandCacCountUpdate() 8155: OutBand(SynB) CAC complete and is available now.
+Oct 27 08:22:14 telekom kernel[127950.503879]: 7992@NOTICE.CFG80211,rai0,dfs_cac_op() 238: (caller:DfsOutBandCacCountUpdate+0x170/0x380 [mt_wifi]) CAC op:2 ch=36 bw=3 status:1
+Oct 27 08:22:14 telekom kernel[127950.503889]: 7992@NOTICE.CFG80211,rai0,DfsOutBandCacCountUpdate() 8168: OutBand(SynB) CAC complete and is available now.
+Oct 27 08:22:14 telekom kernel[127950.503921]: 7992@WARN.CFG80211,rai0,dfs_off_cac_end_update() 4111: zero-wait CAC end, ch_stat 3
+Oct 27 08:22:14 telekom kernel[127950.503938]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandSetChannel() 8599: [RDM] SynNum: 2, Channel: 132, Bw: 0
+Oct 27 08:22:14 telekom kernel[127950.503970]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandSetChannel() 8648: Dedicated Running: OutBand set Channel to 132
+Oct 27 08:22:14 telekom kernel[127950.504036]: 7992@NOTICE.CFG80211,rai0,DfsDedicatedOutBandRDDRunning() 7877: bw is 3
+Oct 27 08:22:14 telekom kernel[127950.504070]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7335: Channel priority is valid
+Oct 27 08:22:14 telekom kernel[127950.504077]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7349: Filter out channel by maximum priority(1), cnt(8) to new cnt(8)
+Oct 27 08:22:14 telekom kernel[127950.504084]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7382: DefSelectCh!!(64), 3
+Oct 27 08:22:14 telekom kernel[127950.504090]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7388: Randomly select a ch: 44 for bw: 3
+Oct 27 08:22:14 telekom kernel[127950.504096]: 7992@NOTICE.CFG80211,rai0,DfsDedicatedOutBandRDDRunning() 7877: bw is 3
+Oct 27 08:22:14 telekom kernel[127950.504124]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7335: Channel priority is valid
+Oct 27 08:22:14 telekom kernel[127950.504131]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7349: Filter out channel by maximum priority(1), cnt(8) to new cnt(8)
+Oct 27 08:22:14 telekom kernel[127950.504137]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7382: DefSelectCh!!(64), 3
+Oct 27 08:22:14 telekom kernel[127950.504143]: 7992@NOTICE.CFG80211,rai0,DfsBwChQueryByDefault() 7388: Randomly select a ch: 48 for bw: 3
+Oct 27 08:22:14 telekom kernel[127950.504228]: 7992@WARN.CFG80211,rai0,DfsDedicatedOutBandRDDStart() 7818: [RDM]: Dedicated CAC time: 65
+

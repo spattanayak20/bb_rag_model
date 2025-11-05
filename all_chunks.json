@@ -1,0 +1,832 @@
+[
+  {
+    "content": "2025-09-18T11:32:48 NTP [INFO] MAC 8C:AE:E7:8E:E4:97 SN SN100001 FW 004.011.120: System time synced via NTP.",
+    "source": "log",
+    "mac": "8C:AE:E7:8E:E4:97",
+    "serial": "SN100001",
+    "level": "INFO",
+    "timestamp": "2025-09-18T11:32:48"
+  },
+  {
+    "content": "2025-09-16T14:53:15 NTP [INFO] MAC CD:07:4E:C0:FF:BB SN SN100002 FW 004.011.082: The device with the firmware version 004.011.082 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "CD:07:4E:C0:FF:BB",
+    "serial": "SN100002",
+    "level": "INFO",
+    "timestamp": "2025-09-16T14:53:15"
+  },
+  {
+    "content": "2025-09-11T20:18:26 NTP [INFO] MAC E9:96:0D:F2:19:6B SN SN100003 FW 004.011.085: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "E9:96:0D:F2:19:6B",
+    "serial": "SN100003",
+    "level": "INFO",
+    "timestamp": "2025-09-11T20:18:26"
+  },
+  {
+    "content": "2025-09-21T19:29:07 NTP [INFO] MAC 89:9B:C6:F0:38:0D SN SN100004 FW 004.011.095: The device with the firmware version 004.011.095 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "89:9B:C6:F0:38:0D",
+    "serial": "SN100004",
+    "level": "INFO",
+    "timestamp": "2025-09-21T19:29:07"
+  },
+  {
+    "content": "2025-09-20T13:56:39 NTP [INFO] MAC 85:57:25:2F:B4:C7 SN SN100005 FW 004.011.053: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "85:57:25:2F:B4:C7",
+    "serial": "SN100005",
+    "level": "INFO",
+    "timestamp": "2025-09-20T13:56:39"
+  },
+  {
+    "content": "2025-09-20T17:43:35 NTP [INFO] MAC 9C:6F:14:0F:94:DB SN SN100006 FW 004.011.036: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "9C:6F:14:0F:94:DB",
+    "serial": "SN100006",
+    "level": "INFO",
+    "timestamp": "2025-09-20T17:43:35"
+  },
+  {
+    "content": "2025-09-11T12:52:52 NTP [ERROR] MAC 3C:3B:DB:FC:3F:2A SN SN100007 FW 004.011.013: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "3C:3B:DB:FC:3F:2A",
+    "serial": "SN100007",
+    "level": "ERROR",
+    "timestamp": "2025-09-11T12:52:52"
+  },
+  {
+    "content": "2025-09-19T06:03:28 NTP [ERROR] MAC 9E:C3:F2:BF:2A:54 SN SN100008 FW 004.011.117: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "9E:C3:F2:BF:2A:54",
+    "serial": "SN100008",
+    "level": "ERROR",
+    "timestamp": "2025-09-19T06:03:28"
+  },
+  {
+    "content": "2025-09-28T21:05:54 NTP [INFO] MAC 6D:59:96:53:73:06 SN SN100009 FW 004.011.020: System time synced via NTP.",
+    "source": "log",
+    "mac": "6D:59:96:53:73:06",
+    "serial": "SN100009",
+    "level": "INFO",
+    "timestamp": "2025-09-28T21:05:54"
+  },
+  {
+    "content": "2025-09-29T07:01:13 NTP [ERROR] MAC 3E:5C:C8:B7:FC:AC SN SN100010 FW 004.011.036: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "3E:5C:C8:B7:FC:AC",
+    "serial": "SN100010",
+    "level": "ERROR",
+    "timestamp": "2025-09-29T07:01:13"
+  },
+  {
+    "content": "2025-09-12T09:27:00 NTP [ERROR] MAC 29:15:B9:6F:54:08 SN SN100011 FW 004.011.101: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "29:15:B9:6F:54:08",
+    "serial": "SN100011",
+    "level": "ERROR",
+    "timestamp": "2025-09-12T09:27:00"
+  },
+  {
+    "content": "2025-09-20T10:13:54 NTP [ERROR] MAC C5:37:F3:30:0C:DC SN SN100012 FW 004.011.083: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "C5:37:F3:30:0C:DC",
+    "serial": "SN100012",
+    "level": "ERROR",
+    "timestamp": "2025-09-20T10:13:54"
+  },
+  {
+    "content": "2025-09-19T02:30:09 NTP [ERROR] MAC 50:C8:E8:99:5B:EA SN SN100013 FW 004.011.035: The device with the firmware version 004.011.035 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "50:C8:E8:99:5B:EA",
+    "serial": "SN100013",
+    "level": "ERROR",
+    "timestamp": "2025-09-19T02:30:09"
+  },
+  {
+    "content": "2025-09-12T12:14:26 NTP [INFO] MAC B9:FE:EE:EE:AD:BE SN SN100014 FW 004.011.108: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "B9:FE:EE:EE:AD:BE",
+    "serial": "SN100014",
+    "level": "INFO",
+    "timestamp": "2025-09-12T12:14:26"
+  },
+  {
+    "content": "2025-09-19T05:37:58 NTP [ERROR] MAC 31:31:D6:8C:16:B7 SN SN100015 FW 004.011.061: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "31:31:D6:8C:16:B7",
+    "serial": "SN100015",
+    "level": "ERROR",
+    "timestamp": "2025-09-19T05:37:58"
+  },
+  {
+    "content": "2025-09-21T20:01:10 NTP [ERROR] MAC 33:CC:F3:DF:E7:13 SN SN100016 FW 004.011.097: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "33:CC:F3:DF:E7:13",
+    "serial": "SN100016",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T20:01:10"
+  },
+  {
+    "content": "2025-09-18T02:22:31 NTP [INFO] MAC 54:99:B5:BF:73:B0 SN SN100017 FW 004.011.021: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "54:99:B5:BF:73:B0",
+    "serial": "SN100017",
+    "level": "INFO",
+    "timestamp": "2025-09-18T02:22:31"
+  },
+  {
+    "content": "2025-09-15T19:15:22 NTP [ERROR] MAC 01:FE:DB:3D:D3:B8 SN SN100018 FW 004.011.079: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "01:FE:DB:3D:D3:B8",
+    "serial": "SN100018",
+    "level": "ERROR",
+    "timestamp": "2025-09-15T19:15:22"
+  },
+  {
+    "content": "2025-09-12T12:05:24 NTP [ERROR] MAC CF:D5:AA:50:8E:3E SN SN100019 FW 004.011.061: The device with the firmware version 004.011.061 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "CF:D5:AA:50:8E:3E",
+    "serial": "SN100019",
+    "level": "ERROR",
+    "timestamp": "2025-09-12T12:05:24"
+  },
+  {
+    "content": "2025-09-28T15:29:08 NTP [INFO] MAC 78:9B:50:42:52:83 SN SN100020 FW 004.011.015: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "78:9B:50:42:52:83",
+    "serial": "SN100020",
+    "level": "INFO",
+    "timestamp": "2025-09-28T15:29:08"
+  },
+  {
+    "content": "2025-09-30T05:15:21 NTP [ERROR] MAC FC:00:95:CB:59:EF SN SN100021 FW 004.011.015: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "FC:00:95:CB:59:EF",
+    "serial": "SN100021",
+    "level": "ERROR",
+    "timestamp": "2025-09-30T05:15:21"
+  },
+  {
+    "content": "2025-09-23T06:14:14 NTP [ERROR] MAC CD:22:2B:CB:60:98 SN SN100022 FW 004.011.030: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "CD:22:2B:CB:60:98",
+    "serial": "SN100022",
+    "level": "ERROR",
+    "timestamp": "2025-09-23T06:14:14"
+  },
+  {
+    "content": "2025-09-22T11:27:27 NTP [INFO] MAC 74:95:5A:1C:7C:92 SN SN100023 FW 004.011.109: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "74:95:5A:1C:7C:92",
+    "serial": "SN100023",
+    "level": "INFO",
+    "timestamp": "2025-09-22T11:27:27"
+  },
+  {
+    "content": "2025-09-25T01:49:52 NTP [INFO] MAC FA:20:36:4F:85:84 SN SN100024 FW 004.011.004: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "FA:20:36:4F:85:84",
+    "serial": "SN100024",
+    "level": "INFO",
+    "timestamp": "2025-09-25T01:49:52"
+  },
+  {
+    "content": "2025-09-29T13:01:23 NTP [INFO] MAC EE:AE:F6:C2:96:C2 SN SN100025 FW 004.011.012: The device with the firmware version 004.011.012 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "EE:AE:F6:C2:96:C2",
+    "serial": "SN100025",
+    "level": "INFO",
+    "timestamp": "2025-09-29T13:01:23"
+  },
+  {
+    "content": "2025-09-30T10:04:06 NTP [INFO] MAC DE:E5:1D:65:00:57 SN SN100026 FW 004.011.024: System time synced via NTP.",
+    "source": "log",
+    "mac": "DE:E5:1D:65:00:57",
+    "serial": "SN100026",
+    "level": "INFO",
+    "timestamp": "2025-09-30T10:04:06"
+  },
+  {
+    "content": "2025-09-22T22:21:06 NTP [INFO] MAC 09:B0:AC:EF:58:C4 SN SN100027 FW 004.011.027: The device with the firmware version 004.011.027 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "09:B0:AC:EF:58:C4",
+    "serial": "SN100027",
+    "level": "INFO",
+    "timestamp": "2025-09-22T22:21:06"
+  },
+  {
+    "content": "2025-09-19T16:00:27 NTP [INFO] MAC B3:F6:9A:13:19:DE SN SN100028 FW 004.011.059: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "B3:F6:9A:13:19:DE",
+    "serial": "SN100028",
+    "level": "INFO",
+    "timestamp": "2025-09-19T16:00:27"
+  },
+  {
+    "content": "2025-09-24T11:32:50 NTP [ERROR] MAC 3F:F8:5F:DA:02:9B SN SN100029 FW 004.011.029: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "3F:F8:5F:DA:02:9B",
+    "serial": "SN100029",
+    "level": "ERROR",
+    "timestamp": "2025-09-24T11:32:50"
+  },
+  {
+    "content": "2025-09-30T08:29:25 NTP [INFO] MAC 90:96:D3:06:E5:08 SN SN100030 FW 004.011.020: The device with the firmware version 004.011.020 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "90:96:D3:06:E5:08",
+    "serial": "SN100030",
+    "level": "INFO",
+    "timestamp": "2025-09-30T08:29:25"
+  },
+  {
+    "content": "2025-09-12T10:01:03 NTP [ERROR] MAC D2:94:98:8D:2A:EF SN SN100031 FW 004.011.071: The device with the firmware version 004.011.071 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "D2:94:98:8D:2A:EF",
+    "serial": "SN100031",
+    "level": "ERROR",
+    "timestamp": "2025-09-12T10:01:03"
+  },
+  {
+    "content": "2025-09-10T07:53:08 NTP [INFO] MAC 1F:B3:B0:70:90:80 SN SN100032 FW 004.011.075: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "1F:B3:B0:70:90:80",
+    "serial": "SN100032",
+    "level": "INFO",
+    "timestamp": "2025-09-10T07:53:08"
+  },
+  {
+    "content": "2025-09-22T03:22:15 NTP [INFO] MAC E3:ED:9A:6F:00:44 SN SN100033 FW 004.011.112: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "E3:ED:9A:6F:00:44",
+    "serial": "SN100033",
+    "level": "INFO",
+    "timestamp": "2025-09-22T03:22:15"
+  },
+  {
+    "content": "2025-09-24T02:15:44 NTP [ERROR] MAC 9E:B3:A0:BC:27:6F SN SN100034 FW 004.011.027: The device with the firmware version 004.011.027 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "9E:B3:A0:BC:27:6F",
+    "serial": "SN100034",
+    "level": "ERROR",
+    "timestamp": "2025-09-24T02:15:44"
+  },
+  {
+    "content": "2025-09-21T19:15:43 NTP [ERROR] MAC 65:04:CD:15:43:C1 SN SN100035 FW 004.011.035: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "65:04:CD:15:43:C1",
+    "serial": "SN100035",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T19:15:43"
+  },
+  {
+    "content": "2025-09-21T10:12:37 NTP [ERROR] MAC 48:A8:8C:D9:57:24 SN SN100036 FW 004.011.005: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "48:A8:8C:D9:57:24",
+    "serial": "SN100036",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T10:12:37"
+  },
+  {
+    "content": "2025-09-15T09:26:01 NTP [ERROR] MAC C9:86:B6:9C:6D:CD SN SN100037 FW 004.011.092: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "C9:86:B6:9C:6D:CD",
+    "serial": "SN100037",
+    "level": "ERROR",
+    "timestamp": "2025-09-15T09:26:01"
+  },
+  {
+    "content": "2025-09-13T04:50:54 NTP [INFO] MAC 5C:93:29:82:2A:61 SN SN100038 FW 004.011.016: System time synced via NTP.",
+    "source": "log",
+    "mac": "5C:93:29:82:2A:61",
+    "serial": "SN100038",
+    "level": "INFO",
+    "timestamp": "2025-09-13T04:50:54"
+  },
+  {
+    "content": "2025-09-19T13:47:51 NTP [INFO] MAC ED:39:35:F2:9C:11 SN SN100039 FW 004.011.045: The device with the firmware version 004.011.045 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "ED:39:35:F2:9C:11",
+    "serial": "SN100039",
+    "level": "INFO",
+    "timestamp": "2025-09-19T13:47:51"
+  },
+  {
+    "content": "2025-09-18T04:52:36 NTP [INFO] MAC 66:C6:0F:47:09:68 SN SN100040 FW 004.011.060: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "66:C6:0F:47:09:68",
+    "serial": "SN100040",
+    "level": "INFO",
+    "timestamp": "2025-09-18T04:52:36"
+  },
+  {
+    "content": "2025-09-22T16:11:18 NTP [ERROR] MAC 9C:BC:5F:B8:38:31 SN SN100041 FW 004.011.016: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "9C:BC:5F:B8:38:31",
+    "serial": "SN100041",
+    "level": "ERROR",
+    "timestamp": "2025-09-22T16:11:18"
+  },
+  {
+    "content": "2025-09-24T10:28:46 NTP [ERROR] MAC DA:1B:86:DB:A2:14 SN SN100042 FW 004.011.024: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "DA:1B:86:DB:A2:14",
+    "serial": "SN100042",
+    "level": "ERROR",
+    "timestamp": "2025-09-24T10:28:46"
+  },
+  {
+    "content": "2025-09-26T07:15:33 NTP [INFO] MAC 49:DA:48:ED:9A:CA SN SN100043 FW 004.011.085: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "49:DA:48:ED:9A:CA",
+    "serial": "SN100043",
+    "level": "INFO",
+    "timestamp": "2025-09-26T07:15:33"
+  },
+  {
+    "content": "2025-09-26T13:14:29 NTP [INFO] MAC 66:FD:A3:9A:45:C4 SN SN100044 FW 004.011.028: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "66:FD:A3:9A:45:C4",
+    "serial": "SN100044",
+    "level": "INFO",
+    "timestamp": "2025-09-26T13:14:29"
+  },
+  {
+    "content": "2025-09-29T03:45:41 NTP [ERROR] MAC 27:69:5A:9C:D3:D0 SN SN100045 FW 004.011.034: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "27:69:5A:9C:D3:D0",
+    "serial": "SN100045",
+    "level": "ERROR",
+    "timestamp": "2025-09-29T03:45:41"
+  },
+  {
+    "content": "2025-09-18T20:30:52 NTP [INFO] MAC 68:30:B6:1F:C7:1F SN SN100046 FW 004.011.062: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "68:30:B6:1F:C7:1F",
+    "serial": "SN100046",
+    "level": "INFO",
+    "timestamp": "2025-09-18T20:30:52"
+  },
+  {
+    "content": "2025-09-18T18:16:52 NTP [INFO] MAC 73:86:13:9A:CD:6F SN SN100047 FW 004.011.075: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "73:86:13:9A:CD:6F",
+    "serial": "SN100047",
+    "level": "INFO",
+    "timestamp": "2025-09-18T18:16:52"
+  },
+  {
+    "content": "2025-09-17T19:06:41 NTP [ERROR] MAC 97:E7:DF:75:76:49 SN SN100048 FW 004.011.102: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "97:E7:DF:75:76:49",
+    "serial": "SN100048",
+    "level": "ERROR",
+    "timestamp": "2025-09-17T19:06:41"
+  },
+  {
+    "content": "2025-09-21T03:02:39 NTP [ERROR] MAC 75:1F:51:86:8D:FB SN SN100049 FW 004.011.062: NTP sync not successful, retry scheduled.",
+    "source": "log",
+    "mac": "75:1F:51:86:8D:FB",
+    "serial": "SN100049",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T03:02:39"
+  },
+  {
+    "content": "2025-09-23T22:03:32 NTP [INFO] MAC 18:15:5F:12:92:AC SN SN100050 FW 004.011.113: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "18:15:5F:12:92:AC",
+    "serial": "SN100050",
+    "level": "INFO",
+    "timestamp": "2025-09-23T22:03:32"
+  },
+  {
+    "content": "2025-09-26T11:00:01 NTP [INFO] MAC AB:1A:E8:B1:5C:D2 SN SN100051 FW 004.011.095: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "AB:1A:E8:B1:5C:D2",
+    "serial": "SN100051",
+    "level": "INFO",
+    "timestamp": "2025-09-26T11:00:01"
+  },
+  {
+    "content": "2025-09-26T16:44:06 NTP [INFO] MAC 76:13:95:B4:2F:B9 SN SN100052 FW 004.011.034: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "76:13:95:B4:2F:B9",
+    "serial": "SN100052",
+    "level": "INFO",
+    "timestamp": "2025-09-26T16:44:06"
+  },
+  {
+    "content": "2025-09-16T09:29:01 NTP [INFO] MAC B6:D6:14:D0:EC:DA SN SN100053 FW 004.011.058: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "B6:D6:14:D0:EC:DA",
+    "serial": "SN100053",
+    "level": "INFO",
+    "timestamp": "2025-09-16T09:29:01"
+  },
+  {
+    "content": "2025-09-21T09:57:12 NTP [ERROR] MAC 0C:93:29:A6:D6:F1 SN SN100054 FW 004.011.021: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "0C:93:29:A6:D6:F1",
+    "serial": "SN100054",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T09:57:12"
+  },
+  {
+    "content": "2025-09-24T22:26:23 NTP [INFO] MAC 6A:3B:AC:36:35:6D SN SN100055 FW 004.011.049: The device with the firmware version 004.011.049 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "6A:3B:AC:36:35:6D",
+    "serial": "SN100055",
+    "level": "INFO",
+    "timestamp": "2025-09-24T22:26:23"
+  },
+  {
+    "content": "2025-09-23T07:05:17 NTP [ERROR] MAC AF:20:39:40:71:1D SN SN100056 FW 004.011.036: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "AF:20:39:40:71:1D",
+    "serial": "SN100056",
+    "level": "ERROR",
+    "timestamp": "2025-09-23T07:05:17"
+  },
+  {
+    "content": "2025-09-15T04:53:04 NTP [INFO] MAC 3F:B3:3A:1B:78:C7 SN SN100057 FW 004.011.053: System time synced via NTP.",
+    "source": "log",
+    "mac": "3F:B3:3A:1B:78:C7",
+    "serial": "SN100057",
+    "level": "INFO",
+    "timestamp": "2025-09-15T04:53:04"
+  },
+  {
+    "content": "2025-09-12T22:32:13 NTP [INFO] MAC E3:71:1F:DA:69:6B SN SN100058 FW 004.011.112: System time synced via NTP.",
+    "source": "log",
+    "mac": "E3:71:1F:DA:69:6B",
+    "serial": "SN100058",
+    "level": "INFO",
+    "timestamp": "2025-09-12T22:32:13"
+  },
+  {
+    "content": "2025-09-18T17:38:28 NTP [INFO] MAC F3:DF:AF:CC:E4:63 SN SN100059 FW 004.011.098: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "F3:DF:AF:CC:E4:63",
+    "serial": "SN100059",
+    "level": "INFO",
+    "timestamp": "2025-09-18T17:38:28"
+  },
+  {
+    "content": "2025-09-24T18:05:24 NTP [ERROR] MAC 69:BC:0C:6B:CE:F1 SN SN100060 FW 004.011.105: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "69:BC:0C:6B:CE:F1",
+    "serial": "SN100060",
+    "level": "ERROR",
+    "timestamp": "2025-09-24T18:05:24"
+  },
+  {
+    "content": "2025-09-23T08:16:58 NTP [ERROR] MAC D2:69:AB:04:12:5A SN SN100061 FW 004.011.058: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "D2:69:AB:04:12:5A",
+    "serial": "SN100061",
+    "level": "ERROR",
+    "timestamp": "2025-09-23T08:16:58"
+  },
+  {
+    "content": "2025-09-11T00:44:02 NTP [INFO] MAC FC:74:57:3D:C0:86 SN SN100062 FW 004.011.050: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "FC:74:57:3D:C0:86",
+    "serial": "SN100062",
+    "level": "INFO",
+    "timestamp": "2025-09-11T00:44:02"
+  },
+  {
+    "content": "2025-09-19T23:10:38 NTP [INFO] MAC 18:AD:8B:AD:6C:9A SN SN100063 FW 004.011.035: System time synced via NTP.",
+    "source": "log",
+    "mac": "18:AD:8B:AD:6C:9A",
+    "serial": "SN100063",
+    "level": "INFO",
+    "timestamp": "2025-09-19T23:10:38"
+  },
+  {
+    "content": "2025-09-16T01:35:27 NTP [INFO] MAC B7:C4:2A:FA:CA:51 SN SN100064 FW 004.011.077: The device with the firmware version 004.011.077 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "B7:C4:2A:FA:CA:51",
+    "serial": "SN100064",
+    "level": "INFO",
+    "timestamp": "2025-09-16T01:35:27"
+  },
+  {
+    "content": "2025-09-28T02:08:26 NTP [ERROR] MAC FB:4A:37:B5:50:47 SN SN100065 FW 004.011.009: NTP sync failed, system time not updated.",
+    "source": "log",
+    "mac": "FB:4A:37:B5:50:47",
+    "serial": "SN100065",
+    "level": "ERROR",
+    "timestamp": "2025-09-28T02:08:26"
+  },
+  {
+    "content": "2025-09-22T15:32:56 NTP [INFO] MAC D4:80:E4:A1:A0:5F SN SN100066 FW 004.011.018: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "D4:80:E4:A1:A0:5F",
+    "serial": "SN100066",
+    "level": "INFO",
+    "timestamp": "2025-09-22T15:32:56"
+  },
+  {
+    "content": "2025-09-10T00:11:00 NTP [INFO] MAC B2:54:5F:97:B0:CD SN SN100067 FW 004.011.013: NTP sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "B2:54:5F:97:B0:CD",
+    "serial": "SN100067",
+    "level": "INFO",
+    "timestamp": "2025-09-10T00:11:00"
+  },
+  {
+    "content": "2025-09-21T02:05:42 NTP [ERROR] MAC 61:78:A0:13:63:AE SN SN100068 FW 004.011.036: NTP sync failed, system time not updated.",
+    "source": "log",
+    "mac": "61:78:A0:13:63:AE",
+    "serial": "SN100068",
+    "level": "ERROR",
+    "timestamp": "2025-09-21T02:05:42"
+  },
+  {
+    "content": "2025-09-10T12:03:37 NTP [INFO] MAC 85:AE:53:12:26:70 SN SN100069 FW 004.011.039: Device NTP sync completed successfully.",
+    "source": "log",
+    "mac": "85:AE:53:12:26:70",
+    "serial": "SN100069",
+    "level": "INFO",
+    "timestamp": "2025-09-10T12:03:37"
+  },
+  {
+    "content": "2025-09-26T20:49:42 NTP [INFO] MAC 1E:66:0E:13:D3:FE SN SN100070 FW 004.011.070: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "1E:66:0E:13:D3:FE",
+    "serial": "SN100070",
+    "level": "INFO",
+    "timestamp": "2025-09-26T20:49:42"
+  },
+  {
+    "content": "2025-09-29T14:00:43 NTP [INFO] MAC 82:A9:D4:AF:62:63 SN SN100071 FW 004.011.099: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "82:A9:D4:AF:62:63",
+    "serial": "SN100071",
+    "level": "INFO",
+    "timestamp": "2025-09-29T14:00:43"
+  },
+  {
+    "content": "2025-09-20T00:46:25 NTP [INFO] MAC E4:96:E1:11:50:96 SN SN100072 FW 004.011.025: The device with the firmware version 004.011.025 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "E4:96:E1:11:50:96",
+    "serial": "SN100072",
+    "level": "INFO",
+    "timestamp": "2025-09-20T00:46:25"
+  },
+  {
+    "content": "2025-09-20T19:40:22 NTP [ERROR] MAC 43:EB:AF:AB:EB:D2 SN SN100073 FW 004.011.092: NTP sync failed, system time not updated.",
+    "source": "log",
+    "mac": "43:EB:AF:AB:EB:D2",
+    "serial": "SN100073",
+    "level": "ERROR",
+    "timestamp": "2025-09-20T19:40:22"
+  },
+  {
+    "content": "2025-09-20T03:29:53 NTP [INFO] MAC D1:99:D3:6E:5D:2F SN SN100074 FW 004.011.060: The device with the firmware version 004.011.060 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "D1:99:D3:6E:5D:2F",
+    "serial": "SN100074",
+    "level": "INFO",
+    "timestamp": "2025-09-20T03:29:53"
+  },
+  {
+    "content": "2025-09-19T01:05:24 NTP [INFO] MAC 50:91:2B:C1:49:43 SN SN100075 FW 004.011.046: The device with the firmware version 004.011.046 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "50:91:2B:C1:49:43",
+    "serial": "SN100075",
+    "level": "INFO",
+    "timestamp": "2025-09-19T01:05:24"
+  },
+  {
+    "content": "2025-09-15T07:58:14 NTP [ERROR] MAC E0:C6:93:34:F8:FA SN SN100076 FW 004.011.040: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "E0:C6:93:34:F8:FA",
+    "serial": "SN100076",
+    "level": "ERROR",
+    "timestamp": "2025-09-15T07:58:14"
+  },
+  {
+    "content": "2025-09-12T21:31:33 NTP [INFO] MAC E0:EC:7A:E2:68:70 SN SN100077 FW 004.011.088: The device with the firmware version 004.011.088 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "E0:EC:7A:E2:68:70",
+    "serial": "SN100077",
+    "level": "INFO",
+    "timestamp": "2025-09-12T21:31:33"
+  },
+  {
+    "content": "2025-09-19T02:18:09 NTP [INFO] MAC FF:32:E6:6E:6A:87 SN SN100078 FW 004.011.050: The device with the firmware version 004.011.050 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "FF:32:E6:6E:6A:87",
+    "serial": "SN100078",
+    "level": "INFO",
+    "timestamp": "2025-09-19T02:18:09"
+  },
+  {
+    "content": "2025-09-12T12:00:30 NTP [ERROR] MAC F8:9E:81:9C:52:9F SN SN100079 FW 004.011.090: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "F8:9E:81:9C:52:9F",
+    "serial": "SN100079",
+    "level": "ERROR",
+    "timestamp": "2025-09-12T12:00:30"
+  },
+  {
+    "content": "2025-09-18T04:35:15 NTP [ERROR] MAC 54:42:F6:69:0A:00 SN SN100080 FW 004.011.061: The device with the firmware version 004.011.061 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "54:42:F6:69:0A:00",
+    "serial": "SN100080",
+    "level": "ERROR",
+    "timestamp": "2025-09-18T04:35:15"
+  },
+  {
+    "content": "2025-09-23T19:08:10 NTP [ERROR] MAC 63:6A:B4:08:4E:CC SN SN100081 FW 004.011.080: The device with the firmware version 004.011.080 hasn't successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "63:6A:B4:08:4E:CC",
+    "serial": "SN100081",
+    "level": "ERROR",
+    "timestamp": "2025-09-23T19:08:10"
+  },
+  {
+    "content": "2025-09-17T19:50:54 NTP [ERROR] MAC 67:F3:FC:4C:94:32 SN SN100082 FW 004.011.094: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "67:F3:FC:4C:94:32",
+    "serial": "SN100082",
+    "level": "ERROR",
+    "timestamp": "2025-09-17T19:50:54"
+  },
+  {
+    "content": "2025-09-24T13:19:57 NTP [INFO] MAC B2:AC:A5:55:CE:67 SN SN100083 FW 004.011.060: System time synced via NTP.",
+    "source": "log",
+    "mac": "B2:AC:A5:55:CE:67",
+    "serial": "SN100083",
+    "level": "INFO",
+    "timestamp": "2025-09-24T13:19:57"
+  },
+  {
+    "content": "2025-09-14T13:01:46 NTP [ERROR] MAC F5:83:C3:F1:AF:1D SN SN100084 FW 004.011.092: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "F5:83:C3:F1:AF:1D",
+    "serial": "SN100084",
+    "level": "ERROR",
+    "timestamp": "2025-09-14T13:01:46"
+  },
+  {
+    "content": "2025-09-12T13:00:12 NTP [INFO] MAC 91:13:17:E0:43:42 SN SN100085 FW 004.011.065: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "91:13:17:E0:43:42",
+    "serial": "SN100085",
+    "level": "INFO",
+    "timestamp": "2025-09-12T13:00:12"
+  },
+  {
+    "content": "2025-09-23T13:35:50 NTP [ERROR] MAC 6C:98:D6:5C:CE:0C SN SN100086 FW 004.011.055: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "6C:98:D6:5C:CE:0C",
+    "serial": "SN100086",
+    "level": "ERROR",
+    "timestamp": "2025-09-23T13:35:50"
+  },
+  {
+    "content": "2025-09-10T19:06:11 NTP [ERROR] MAC EE:CA:4B:6F:19:F2 SN SN100087 FW 004.011.105: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "EE:CA:4B:6F:19:F2",
+    "serial": "SN100087",
+    "level": "ERROR",
+    "timestamp": "2025-09-10T19:06:11"
+  },
+  {
+    "content": "2025-09-14T01:09:12 NTP [ERROR] MAC 33:A5:4C:30:03:58 SN SN100088 FW 004.011.012: Device failed to sync NTP time.",
+    "source": "log",
+    "mac": "33:A5:4C:30:03:58",
+    "serial": "SN100088",
+    "level": "ERROR",
+    "timestamp": "2025-09-14T01:09:12"
+  },
+  {
+    "content": "2025-09-12T07:47:37 NTP [INFO] MAC 94:85:98:F9:37:5F SN SN100089 FW 004.011.013: The device with the firmware version 004.011.013 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "94:85:98:F9:37:5F",
+    "serial": "SN100089",
+    "level": "INFO",
+    "timestamp": "2025-09-12T07:47:37"
+  },
+  {
+    "content": "2025-09-27T10:26:56 NTP [ERROR] MAC 24:C3:CE:24:89:20 SN SN100090 FW 004.011.002: Unable to reach NTP server, sync failed.",
+    "source": "log",
+    "mac": "24:C3:CE:24:89:20",
+    "serial": "SN100090",
+    "level": "ERROR",
+    "timestamp": "2025-09-27T10:26:56"
+  },
+  {
+    "content": "2025-09-21T05:53:51 NTP [INFO] MAC 62:0D:0D:76:AA:6B SN SN100091 FW 004.011.041: The device with the firmware version 004.011.041 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "62:0D:0D:76:AA:6B",
+    "serial": "SN100091",
+    "level": "INFO",
+    "timestamp": "2025-09-21T05:53:51"
+  },
+  {
+    "content": "2025-09-12T12:58:48 NTP [INFO] MAC F2:23:90:75:43:4C SN SN100092 FW 004.011.091: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "F2:23:90:75:43:4C",
+    "serial": "SN100092",
+    "level": "INFO",
+    "timestamp": "2025-09-12T12:58:48"
+  },
+  {
+    "content": "2025-09-13T16:50:56 NTP [INFO] MAC 1E:B5:05:D5:33:DE SN SN100093 FW 004.011.113: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "1E:B5:05:D5:33:DE",
+    "serial": "SN100093",
+    "level": "INFO",
+    "timestamp": "2025-09-13T16:50:56"
+  },
+  {
+    "content": "2025-09-29T03:20:20 NTP [ERROR] MAC 5E:26:5A:49:6B:BC SN SN100094 FW 004.011.027: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "5E:26:5A:49:6B:BC",
+    "serial": "SN100094",
+    "level": "ERROR",
+    "timestamp": "2025-09-29T03:20:20"
+  },
+  {
+    "content": "2025-09-18T05:26:26 NTP [ERROR] MAC BD:77:47:C5:0A:6F SN SN100095 FW 004.011.063: NTP sync failed, system time not updated.",
+    "source": "log",
+    "mac": "BD:77:47:C5:0A:6F",
+    "serial": "SN100095",
+    "level": "ERROR",
+    "timestamp": "2025-09-18T05:26:26"
+  },
+  {
+    "content": "2025-09-13T06:47:35 NTP [INFO] MAC 1F:B1:B7:CB:54:32 SN SN100096 FW 004.011.067: System time synced via NTP.",
+    "source": "log",
+    "mac": "1F:B1:B7:CB:54:32",
+    "serial": "SN100096",
+    "level": "INFO",
+    "timestamp": "2025-09-13T06:47:35"
+  },
+  {
+    "content": "2025-09-26T19:51:59 NTP [INFO] MAC 90:AD:2C:62:91:DF SN SN100097 FW 004.011.028: The device with the firmware version 004.011.028 has successfully updated the IPv4 system time.",
+    "source": "log",
+    "mac": "90:AD:2C:62:91:DF",
+    "serial": "SN100097",
+    "level": "INFO",
+    "timestamp": "2025-09-26T19:51:59"
+  },
+  {
+    "content": "2025-09-20T08:29:00 NTP [ERROR] MAC EE:3E:C2:85:43:D7 SN SN100098 FW 004.011.032: NTP sync failed, system time not updated.",
+    "source": "log",
+    "mac": "EE:3E:C2:85:43:D7",
+    "serial": "SN100098",
+    "level": "ERROR",
+    "timestamp": "2025-09-20T08:29:00"
+  },
+  {
+    "content": "2025-09-24T00:36:35 NTP [ERROR] MAC FC:AB:96:10:43:3D SN SN100099 FW 004.011.046: NTP quick sync failed, set ntp status as 0.",
+    "source": "log",
+    "mac": "FC:AB:96:10:43:3D",
+    "serial": "SN100099",
+    "level": "ERROR",
+    "timestamp": "2025-09-24T00:36:35"
+  },
+  {
+    "content": "2025-09-25T17:42:39 NTP [INFO] MAC 32:86:1A:E4:39:B7 SN SN100100 FW 004.011.066: NTP quick sync succeeded, set ntp status as 3.",
+    "source": "log",
+    "mac": "32:86:1A:E4:39:B7",
+    "serial": "SN100100",
+    "level": "INFO",
+    "timestamp": "2025-09-25T17:42:39"
+  },
+  {
+    "content": "# NTP Log Reference for RAG+LLM",
+    "source": "doc",
+    "section": null
+  },
+  {
+    "content": "- **MAC:** Unique MAC address of the device.\n- **Serial_Number:** Device serial number.\n- **Firmware_Version:** Firmware identifier running on the device.\n- **Timestamp:** When the log event occurred (ISO format).\n- **Log_type:** For NTP logs, always \"ntp_log\".\n- **Log_text:** Human-readable message about the NTP sync attempt.\n- **Component:** Should be \"NTP\" for time synchronization logs.\n- **Level:** Log severity level\u2014INFO (success), ERROR (failure).",
+    "source": "doc",
+    "section": "Fields"
+  },
+  {
+    "content": "- `System time synced via NTP.`  \n  _NTP synchronization succeeded._  \n- `The device with the firmware version ... has successfully updated the IPv4 system time.`  \n  _NTP synchronization succeeded on the given firmware._\n- `NTP sync succeeded, set ntp status as 3.`  \n  _NTP synchronization succeeded._\n- `NTP quick sync succeeded, set ntp status as 3.`  \n  _NTP quick synchronization succeeded._\n- `Device NTP sync completed successfully.`  \n  _Device has completed NTP synchronization successfully._\n- `NTP quick sync failed, set ntp status as 0.`  \n  _NTP quick synchronization failed._\n- `The device with the firmware version ... hasn't successfully updated the IPv4 system time.`  \n  _NTP synchronization failed on the given firmware._\n- `Device failed to sync NTP time.`  \n  _Device could not synchronize time via NTP._\n- `Unable to reach NTP server, sync failed.`  \n  _Device could not contact the NTP server._\n- `NTP sync not successful, retry scheduled.`  \n  _NTP synchronization failed; a retry is planned._\n- `NTP sync failed, system time not updated.`  \n  _NTP synchronization failed; time remains incorrect._",
+    "source": "doc",
+    "section": "Log Text Patterns & Meaning"
+  },
+  {
+    "content": "- **ntp status as 3:** Sync Succeeded.\n- **ntp status as 0:** Sync Failed.",
+    "source": "doc",
+    "section": "Status Codes"
+  },
+  {
+    "content": "1. Device attempts to sync time using NTP.\n2. If successful, an INFO log is written.\n3. If unsuccessful, an ERROR log is written, reason in `Log_text`.\n4. Firmware version and timestamp provide context for troubleshooting.",
+    "source": "doc",
+    "section": "Workflow"
+  },
+  {
+    "content": "- Is NTP synced for MAC or Serial Number?\n- What is the sync status for a specific device and time?\n- On which firmware did NTP fail or succeed?",
+    "source": "doc",
+    "section": "Common Queries Supported"
+  }
+]
